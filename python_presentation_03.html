@@ -95,7 +95,7 @@
     .slide {
       position: absolute;
       inset: 0;
-      padding: 3rem 4.5rem 3.5rem;
+      padding: 2rem 4rem 2rem;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -188,26 +188,26 @@
     }
 
     h1.slide-title, .slide-title {
-      font-size: 2.4rem;
+      font-size: 2.15rem;
       font-weight: 700;
       color: var(--text-bright);
       line-height: 1.2;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.15rem;
       letter-spacing: -0.01em;
     }
 
     h2.slide-subtitle, .slide-subtitle {
-      font-size: 1.4rem;
+      font-size: 1.3rem;
       font-weight: 500;
       color: var(--text-muted);
-      margin-bottom: 2rem;
+      margin-bottom: 1.5rem;
     }
 
     p.lead, .lead {
-      font-size: 1.25rem;
-      line-height: 1.7;
+      font-size: 1.15rem;
+      line-height: 1.6;
       color: var(--text);
-      margin-bottom: 1.5rem;
+      margin-bottom: 1rem;
     }
 
     /* Bullets */
@@ -215,9 +215,9 @@
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 0.85rem;
-      font-size: 1.15rem;
-      line-height: 1.7;
+      gap: 0.6rem;
+      font-size: 1.05rem;
+      line-height: 1.55;
       color: var(--text);
     }
 
@@ -288,15 +288,15 @@
       border-radius: 8px;
       overflow: hidden;
       font-family: ui-monospace, SFMono-Regular, "Cascadia Code", "Fira Code", Consolas, monospace;
-      font-size: 0.95rem;
-      line-height: 1.6;
+      font-size: 0.88rem;
+      line-height: 1.48;
       box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
       width: 100%;
     }
 
     .code-box-header {
       background: #2d2d2d;
-      padding: 0.45rem 1rem;
+      padding: 0.35rem 0.9rem;
       font-size: 0.75rem;
       color: var(--text-muted);
       display: flex;
@@ -306,7 +306,7 @@
     }
 
     .code-box-body {
-      padding: 1.25rem;
+      padding: 0.75rem 0.95rem 0.4rem;
       white-space: pre-wrap;
       word-break: break-word;
       overflow-wrap: anywhere;
@@ -315,22 +315,23 @@
     }
 
     .output-box {
-      margin-top: 0.75rem;
+      margin-top: 0;
       background: #1e1e1e;
       border-top: 1px dashed #3c3c3c;
-      padding: 0.75rem 1rem;
-      font-size: 0.9rem;
-      color: #9cdcfe;
-      white-space: pre-wrap;
+      padding: 0.45rem 0.95rem;
+      font-size: 0.84rem;
+      line-height: 1.4;
+      white-space: normal;
       word-break: break-word;
       overflow-wrap: anywhere;
       overflow-x: hidden;
+      color: #9cdcfe;
     }
 
     .output-box .out-label {
       color: var(--text-muted);
-      font-size: 0.75rem;
-      margin-bottom: 0.25rem;
+      font-size: 0.72rem;
+      margin-bottom: 0.15rem;
       text-transform: uppercase;
       letter-spacing: 0.05em;
     }
@@ -537,13 +538,11 @@
 <span class="token-com"># Concatenation (+) produces a brand NEW third list</span>
 <span class="token-var">combined</span> <span class="token-op">=</span> <span class="token-var">a</span> <span class="token-op">+</span> <span class="token-var">b</span>
 <span class="token-fn">print</span>(<span class="token-str">'Combined (+):'</span>, <span class="token-var">combined</span>)
-
 <span class="token-com"># Mutable testing: in-place += maintains SAME memory id</span>
 <span class="token-var">my_list</span> <span class="token-op">=</span> []
 <span class="token-fn">print</span>(<span class="token-str">'id(my_list) before:'</span>, <span class="token-fn">id</span>(<span class="token-var">my_list</span>))
 <span class="token-kw">for</span> <span class="token-var">index</span> <span class="token-kw">in</span> <span class="token-fn">range</span>(<span class="token-num">1</span>, <span class="token-num">6</span>):
     <span class="token-var">my_list</span> <span class="token-op">+=</span> [<span class="token-var">index</span>]
-
 <span class="token-fn">print</span>(<span class="token-str">'my_list:'</span>, <span class="token-var">my_list</span>)
 <span class="token-fn">print</span>(<span class="token-str">'id(my_list) after: '</span>, <span class="token-fn">id</span>(<span class="token-var">my_list</span>), <span class="token-str">'(unchanged!)'</span>)</div>
             <div class="output-box">

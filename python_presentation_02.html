@@ -96,7 +96,7 @@
     .slide {
       position: absolute;
       inset: 0;
-      padding: 3rem 4.5rem 3.5rem;
+      padding: 2rem 4rem 2rem;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -190,28 +190,28 @@
 
     h1.slide-title,
     .slide-title {
-      font-size: 2.4rem;
+      font-size: 2.15rem;
       font-weight: 700;
       color: var(--text-bright);
       line-height: 1.2;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.15rem;
       letter-spacing: -0.01em;
     }
 
     h2.slide-subtitle,
     .slide-subtitle {
-      font-size: 1.4rem;
+      font-size: 1.3rem;
       font-weight: 500;
       color: var(--text-muted);
-      margin-bottom: 2rem;
+      margin-bottom: 1.5rem;
     }
 
     p.lead,
     .lead {
-      font-size: 1.25rem;
-      line-height: 1.7;
+      font-size: 1.15rem;
+      line-height: 1.6;
       color: var(--text);
-      margin-bottom: 1.5rem;
+      margin-bottom: 1rem;
     }
 
     /* Bullets */
@@ -220,9 +220,9 @@
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 0.85rem;
-      font-size: 1.15rem;
-      line-height: 1.7;
+      gap: 0.6rem;
+      font-size: 1.05rem;
+      line-height: 1.55;
       color: var(--text);
     }
 
@@ -297,15 +297,15 @@
       border-radius: 8px;
       overflow: hidden;
       font-family: ui-monospace, SFMono-Regular, "Cascadia Code", "Fira Code", Consolas, monospace;
-      font-size: 0.95rem;
-      line-height: 1.6;
+      font-size: 0.88rem;
+      line-height: 1.48;
       box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
       width: 100%;
     }
 
     .code-box-header {
       background: #2d2d2d;
-      padding: 0.45rem 1rem;
+      padding: 0.35rem 0.9rem;
       font-size: 0.75rem;
       color: var(--text-muted);
       display: flex;
@@ -315,7 +315,7 @@
     }
 
     .code-box-body {
-      padding: 1.25rem;
+      padding: 0.75rem 0.95rem 0.4rem;
       white-space: pre-wrap;
       word-break: break-word;
       overflow-wrap: anywhere;
@@ -324,22 +324,23 @@
     }
 
     .output-box {
-      margin-top: 0.75rem;
+      margin-top: 0;
       background: #1e1e1e;
       border-top: 1px dashed #3c3c3c;
-      padding: 0.75rem 1rem;
-      font-size: 0.9rem;
-      color: #9cdcfe;
-      white-space: pre-wrap;
+      padding: 0.45rem 0.95rem;
+      font-size: 0.84rem;
+      line-height: 1.4;
+      white-space: normal;
       word-break: break-word;
       overflow-wrap: anywhere;
       overflow-x: hidden;
+      color: #9cdcfe;
     }
 
     .output-box .out-label {
       color: var(--text-muted);
-      font-size: 0.75rem;
-      margin-bottom: 0.25rem;
+      font-size: 0.72rem;
+      margin-bottom: 0.15rem;
       text-transform: uppercase;
       letter-spacing: 0.05em;
     }
@@ -639,34 +640,48 @@
       <!-- Slide 6: Multi-way Branching -->
       <section class="slide" id="slide-6">
         <div class="eyebrow">Branching Logic</div>
-        <h1 class="slide-title">Multi-way Branching: if-elif-else</h1>
-        <div class="grid-2col">
-          <div>
-            <p class="lead">When a decision involves more than two mutually exclusive alternatives, use the <code
-                class="inline-code">if elif else</code> structure.</p>
-            <ul class="bullet-list">
-              <li>Python tests conditions sequentially from top to bottom.</li>
-              <li>The <strong>first</strong> condition that evaluates to <code class="inline-code">True</code> runs its
-                suite.</li>
-              <li>All subsequent <code class="inline-code">elif</code> and <code class="inline-code">else</code> suites
-                are bypassed immediately.</li>
-              <li>The optional <code class="inline-code">else</code> clause acts as a fallback catch-all.</li>
-            </ul>
-          </div>
-          <div class="code-box">
-            <div class="code-box-header"><span>python — ticket_pricing.py</span><span>Multi-branch</span></div>
-            <div class="code-box-body"><span class="token-var">age</span> <span class="token-op">=</span> <span class="token-fn">int</span>(<span class="token-fn">input</span>(<span class="token-str">'Please enter your age: '</span>))
+        <h1 class="slide-title">Multi-way Branching: <code class="inline-code" style="font-size: 2rem;">if-elif-else</code> vs. <code class="inline-code" style="font-size: 2rem;">if-if-else</code></h1>
+        <p class="lead" style="margin-bottom: 1.5rem; font-size: 1.05rem; color: var(--text-muted);">
+          Case study with <code class="inline-code">age = 12</code>
+        </p>
+        <div class="grid-equal">
+          <!-- Left Column: if-elif-else -->
+          <div class="code-box" style="border: 1px solid rgba(16, 185, 129, 0.4); border-top: 3px solid #10b981;">
+            <div class="code-box-header" style="display: flex; justify-content: space-between; align-items: center; background: rgba(16, 185, 129, 0.1);">
+              <span><strong style="color: #4ade80;">if - elif - else</strong> (Mutually Exclusive)</span>
+              <span style="background: rgba(16, 185, 129, 0.25); color: #4ade80; padding: 2px 8px; border-radius: 4px; font-size: 0.72rem; font-weight: 700;">✓ 1 TICKET</span>
+            </div>
+            <div class="code-box-body" style="padding: 0.9rem 1rem; font-size: 0.95rem; line-height: 1.6;"><span class="token-var">age</span> <span class="token-op">=</span> <span class="token-num">12</span>
 
 <span class="token-kw">if</span> <span class="token-var">age</span> <span class="token-op">&lt;</span> <span class="token-num">18</span>:
-    <span class="token-fn">print</span>(<span class="token-str">'Youth ticket: $10'</span>)
+    <span class="token-fn">print</span>(<span class="token-str">'Youth ticket: $10'</span>)     <span class="token-com"># True &rarr; RUNS</span>
 <span class="token-kw">elif</span> <span class="token-var">age</span> <span class="token-op">&lt;</span> <span class="token-num">65</span>:
-    <span class="token-fn">print</span>(<span class="token-str">'Standard ticket: $18'</span>)
+    <span class="token-fn">print</span>(<span class="token-str">'Standard ticket: $18'</span>)  <span class="token-com"># Skipped</span>
 <span class="token-kw">else</span>:
-    <span class="token-fn">print</span>(<span class="token-str">'Senior ticket: $12'</span>)</div>
-            <div class="output-box">
-              <div class="out-label">Sample Run (age = 70)</div>
-              <div>Please enter your age: 70</div>
-              <div>Senior ticket: $12</div>
+    <span class="token-fn">print</span>(<span class="token-str">'Senior ticket: $12'</span>)    <span class="token-com"># Skipped</span></div>
+            <div class="output-box" style="border-top: 1px solid #2d2d30;">
+              <div class="out-label" style="color: #4ade80;">Output</div>
+              <div style="color: #4ade80; font-weight: 700; font-size: 1.05rem;">Youth ticket: $10</div>
+            </div>
+          </div>
+
+          <!-- Right Column: if-if-else -->
+          <div class="code-box" style="border: 1px solid rgba(239, 68, 68, 0.4); border-top: 3px solid #ef4444;">
+            <div class="code-box-header" style="display: flex; justify-content: space-between; align-items: center; background: rgba(239, 68, 68, 0.1);">
+              <span><strong style="color: #f87171;">if - if - else</strong> (Independent Checks)</span>
+              <span style="background: rgba(239, 68, 68, 0.25); color: #f87171; padding: 2px 8px; border-radius: 4px; font-size: 0.72rem; font-weight: 700;">✗ 2 TICKETS (BUG)</span>
+            </div>
+            <div class="code-box-body" style="padding: 0.75rem 0.95rem 0.4rem; font-size: 0.95rem; line-height: 1.6;"><span class="token-var">age</span> <span class="token-op">=</span> <span class="token-num">12</span>
+
+<span class="token-kw">if</span> <span class="token-var">age</span> <span class="token-op">&lt;</span> <span class="token-num">18</span>:
+    <span class="token-fn">print</span>(<span class="token-str">'Youth ticket: $10'</span>)     <span class="token-com"># True &rarr; RUNS</span>
+<span class="token-kw">if</span> <span class="token-var">age</span> <span class="token-op">&lt;</span> <span class="token-num">65</span>:
+    <span class="token-fn">print</span>(<span class="token-str">'Standard ticket: $18'</span>)  <span class="token-com"># True &rarr; ALSO RUNS!</span>
+<span class="token-kw">else</span>:
+    <span class="token-fn">print</span>(<span class="token-str">'Senior ticket: $12'</span>)    <span class="token-com"># Skipped</span></div>
+            <div class="output-box" style="border-top: 1px solid #2d2d30;">
+              <div class="out-label" style="color: #f87171;">Output</div>
+              <div style="color: #f87171; font-weight: 700; font-size: 1.05rem; line-height: 1.4;">Youth ticket: $10<br>Standard ticket: $18</div>
             </div>
           </div>
         </div>
