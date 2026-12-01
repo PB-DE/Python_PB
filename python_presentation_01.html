@@ -380,6 +380,20 @@
       color: var(--text-bright);
       border-color: var(--accent);
     }
+
+    /* Mathematical Typography */
+    .math-inline {
+      font-family: "Cambria Math", "STIX Two Math", Georgia, "Times New Roman", serif;
+      font-size: 1.05em;
+      color: var(--text-bright);
+      letter-spacing: 0.01em;
+    }
+
+    .math-inline sup,
+    .math-inline sub {
+      font-size: 0.72em;
+      line-height: 0;
+    }
   </style>
 </head>
 
@@ -468,7 +482,7 @@
               <li>Humans naturally use a <strong>decimal (base-10)</strong> system:
                 <ul>
                   <li>Symbols used: <code class="inline-code">{0, 1, 2, 3, 4, 5, 6, 7, 8, 9}</code></li>
-                  <li>Each position represents a power of 10 ($10^n$).</li>
+                  <li>Each position represents a power of 10 (<span class="math-inline">10<sup><i>n</i></sup></span>).</li>
                 </ul>
               </li>
               <li>Consider the decimal number <strong>1979</strong>:</li>
@@ -524,7 +538,7 @@
             </div>
             <div
               style="background: #1e1e1e; padding: 0.75rem; border-radius: 6px; font-size: 0.85rem; color: var(--text-muted);">
-              General rule: An $n$-bit unsigned integer can represent $2^n$ distinct values from $0$ up to $2^n - 1$.
+              General rule: An <span class="math-inline"><i>n</i></span>-bit unsigned integer can represent <span class="math-inline">2<sup><i>n</i></sup></span> distinct values from <span class="math-inline">0</span> up to <span class="math-inline">2<sup><i>n</i></sup> &minus; 1</span>.
             </div>
           </div>
         </div>

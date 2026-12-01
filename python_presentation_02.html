@@ -415,6 +415,68 @@
       color: var(--text-bright);
       border-color: var(--accent);
     }
+
+    /* Mathematical Typography */
+    .math-inline {
+      font-family: "Cambria Math", "STIX Two Math", Georgia, "Times New Roman", serif;
+      font-size: 1.05em;
+      color: var(--text-bright);
+      letter-spacing: 0.01em;
+    }
+
+    .math-inline sup,
+    .math-inline sub,
+    .math-block sup,
+    .math-block sub {
+      font-size: 0.72em;
+      line-height: 0;
+    }
+
+    .math-block {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      margin: 0.65rem 0 0.25rem;
+      padding: 0.65rem 1rem;
+      background: #1e1e1e;
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent-cyan);
+      border-radius: 6px;
+      font-family: "Cambria Math", "STIX Two Math", Georgia, "Times New Roman", serif;
+      font-size: 1.2rem;
+      color: var(--text-bright);
+    }
+
+    .math-frac {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      vertical-align: middle;
+      line-height: 1.25;
+      font-size: 0.92em;
+    }
+
+    .math-num {
+      padding: 0 0.4rem 0.2rem;
+      border-bottom: 1.5px solid var(--text-bright);
+    }
+
+    .math-den {
+      padding: 0.2rem 0.4rem 0;
+    }
+
+    .math-sqrt {
+      display: inline-flex;
+      align-items: baseline;
+      white-space: nowrap;
+    }
+
+    .math-radicand {
+      border-top: 1.4px solid currentColor;
+      padding: 0 0.12em 0 0.06em;
+      line-height: 1.05;
+    }
   </style>
 </head>
 
@@ -1023,8 +1085,8 @@
               <li><strong style="color: var(--accent-gold);">Key Interview Question:</strong> Why initialize <code
                   class="inline-code">running_product = 1</code> instead of <code class="inline-code">0</code>?
                 <ul>
-                  <li>0 is the additive identity ($x + 0 = x$).</li>
-                  <li>1 is the multiplicative identity ($x \times 1 = x$). Multiplying by 0 collapses the entire product
+                  <li>0 is the additive identity (<span class="math-inline"><i>x</i> + 0 = <i>x</i></span>).</li>
+                  <li>1 is the multiplicative identity (<span class="math-inline"><i>x</i> &times; 1 = <i>x</i></span>). Multiplying by 0 collapses the entire product
                     to 0!</li>
                 </ul>
               </li>
@@ -1065,8 +1127,8 @@
               </li>
               <li><strong>2. Processing:</strong> The core loop executing transformations and applying logic.</li>
               <li><strong>3. Termination:</strong> Format results, display outputs, or return values.</li>
-              <li><strong>Fibonacci Sequence:</strong> $F_n = F_{n-1} + F_{n-2}$, starting with $0, 1, 1, 2, 3, 5, 8,
-                13\dots$</li>
+              <li><strong>Fibonacci Sequence:</strong> <span class="math-inline"><i>F</i><sub><i>n</i></sub> = <i>F</i><sub><i>n</i>&minus;1</sub> + <i>F</i><sub><i>n</i>&minus;2</sub></span>, starting with <span class="math-inline">0, 1, 1, 2, 3, 5, 8,
+                13&hellip;</span></li>
             </ul>
           </div>
           <div class="code-box">
@@ -1303,7 +1365,7 @@
               <li>Parentheses <code class="inline-code">()</code> remain mandatory in both the definition header and
                 caller invocation.</li>
               <li>Omitting parentheses when calling references the function object itself rather than executing it!</li>
-              <li><strong>Case Study:</strong> <code class="inline-code">get_pi()</code> returning $\pi \approx 3.1415$
+              <li><strong>Case Study:</strong> <code class="inline-code">get_pi()</code> returning <span class="math-inline">&pi; &approx; 3.1415</span>
                 to compute circle area.</li>
             </ul>
           </div>
@@ -1337,7 +1399,15 @@
               header.</p>
             <ul class="bullet-list">
               <li><strong>Body Mass Index (BMI):</strong>
-                $$\text{BMI} = \frac{\text{weight (kg)}}{\text{height (m)}^2}$$</li>
+                <div class="math-block">
+                  <span>BMI</span>
+                  <span>=</span>
+                  <span class="math-frac">
+                    <span class="math-num">weight (kg)</span>
+                    <span class="math-den">height (m)<sup>2</sup></span>
+                  </span>
+                </div>
+              </li>
               <li>Requires two distinct inputs: weight in kilograms (<code class="inline-code">w</code>) and height in
                 meters (<code class="inline-code">h</code>).</li>
               <li>Inputs are matched sequentially by position.</li>
@@ -1377,7 +1447,7 @@
               <li>Load capabilities using <code class="inline-code">import random</code>.</li>
               <li>Access module functions using dot notation: <code class="inline-code">random.random()</code>.</li>
               <li><code class="inline-code">random.random()</code> returns a floating-point number in the half-open
-                interval $[0.0, 1.0)$.</li>
+                interval <span class="math-inline">[0.0, 1.0)</span>.</li>
               <li>Each call generates an unpredictable subsequent value in the sequence.</li>
             </ul>
           </div>
@@ -1418,8 +1488,8 @@
                   <li><code class="inline-code">stop</code>: exclusive upper bound.</li>
                 </ul>
               </li>
-              <li><code class="inline-code">random.randrange(1, 11)</code> selects from $\{1, 2, 3, 4, 5, 6, 7, 8, 9,
-                10\}$.</li>
+              <li><code class="inline-code">random.randrange(1, 11)</code> selects from <span class="math-inline">{1, 2, 3, 4, 5, 6, 7, 8, 9,
+                10}</span>.</li>
               <li>A 6-sided die roll uses <code class="inline-code">random.randrange(1, 7)</code>.</li>
             </ul>
           </div>
@@ -1458,8 +1528,8 @@
                 summing them.</li>
               <li><strong>Statistical Question:</strong> What is the most likely outcome when rolling two dice?
                 <ul>
-                  <li><strong>7</strong> is the most probable outcome ($6/36 \approx 16.67\%$).</li>
-                  <li>Combinations: $(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)$.</li>
+                  <li><strong>7</strong> is the most probable outcome (<span class="math-inline">6/36 &approx; 16.67%</span>).</li>
+                  <li>Combinations: <span class="math-inline">(1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1)</span>.</li>
                 </ul>
               </li>
             </ul>
@@ -1578,11 +1648,11 @@
             <p class="lead">The <code class="inline-code">math</code> module delivers high-performance C-level
               implementations of standard mathematical functions.</p>
             <ul class="bullet-list">
-              <li><code class="inline-code">math.sqrt(x)</code>: Computes the square root $\sqrt{x}$ for any
+              <li><code class="inline-code">math.sqrt(x)</code>: Computes the square root <span class="math-inline"><span class="math-sqrt">&radic;<span class="math-radicand"><i>x</i></span></span></span> for any
                 non-negative number.</li>
-              <li><code class="inline-code">math.pi</code>: High-precision representation of $\pi \approx
-                3.1415926535...$</li>
-              <li><code class="inline-code">math.e</code>: Euler's number $e \approx 2.71828...$</li>
+              <li><code class="inline-code">math.pi</code>: High-precision representation of <span class="math-inline">&pi; &approx;
+                3.1415926535&hellip;</span></li>
+              <li><code class="inline-code">math.e</code>: Euler's number <span class="math-inline"><i>e</i> &approx; 2.71828&hellip;</span></li>
               <li>Trigonometric, logarithmic, and power functions (<code class="inline-code">math.sin</code>, <code
                   class="inline-code">math.log</code>, <code class="inline-code">math.floor</code>).</li>
             </ul>
