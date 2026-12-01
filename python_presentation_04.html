@@ -1227,21 +1227,21 @@
           </div>
           <div class="code-box">
             <div class="code-box-header"><span>python — concat_repeat.py</span><span>Operators</span></div>
-            <div class="code-box-body"><span class="token-var">s1</span> <span class="token-op">=</span> <span class="token-str">'Loquacious'</span>
-<span class="token-var">s2</span> <span class="token-op">=</span> <span class="token-str">'D is in da house'</span>
+            <div class="code-box-body"><span class="token-var">s1</span> <span class="token-op">=</span> <span class="token-str">'Harry'</span>
+<span class="token-var">s2</span> <span class="token-op">=</span> <span class="token-str">' is in da house'</span>
 
 <span class="token-com"># Concatenation with +=</span>
 <span class="token-var">s1</span> <span class="token-op">+=</span> <span class="token-var">s2</span>
 <span class="token-fn">print</span>(<span class="token-str">'Concatenated:'</span>, <span class="token-var">s1</span>)
 
 <span class="token-com"># Repetition with * operator</span>
-<span class="token-var">tag</span> <span class="token-op">=</span> <span class="token-str">'LoqD '</span>
+<span class="token-var">tag</span> <span class="token-op">=</span> <span class="token-str">'Harry '</span>
 <span class="token-var">repeated</span> <span class="token-op">=</span> <span class="token-var">tag</span> <span class="token-op">*</span> <span class="token-num">5</span>
 <span class="token-fn">print</span>(<span class="token-str">'Repeated 5x: '</span>, <span class="token-var">repeated</span>)</div>
             <div class="output-box">
               <div class="out-label">Output</div>
-              <div>Concatenated: LoquaciousD is in da house</div>
-              <div>Repeated 5x:  LoqD LoqD LoqD LoqD LoqD </div>
+              <div>Concatenated: Harry is in da house</div>
+              <div>Repeated 5x:  Harry Harry Harry Harry Harry </div>
             </div>
           </div>
         </div>
@@ -1296,8 +1296,8 @@
           </div>
           <div class="code-box">
             <div class="code-box-header"><span>python — case_compare.py</span><span>Case Methods</span></div>
-            <div class="code-box-body"><span class="token-var">s1</span> <span class="token-op">=</span> <span class="token-str">'Loquacious D'</span>
-<span class="token-var">s2</span> <span class="token-op">=</span> <span class="token-str">'loquacious d'</span>
+            <div class="code-box-body"><span class="token-var">s1</span> <span class="token-op">=</span> <span class="token-str">'Harry'</span>
+<span class="token-var">s2</span> <span class="token-op">=</span> <span class="token-str">'harry'</span>
 
 <span class="token-fn">print</span>(<span class="token-str">'Direct equality (s1 == s2):  '</span>, <span class="token-var">s1</span> <span class="token-op">==</span> <span class="token-var">s2</span>)
 
@@ -1308,7 +1308,7 @@
               <div class="out-label">Output</div>
               <div>Direct equality (s1 == s2):   False</div>
               <div>s1.upper() == s2.upper():       True</div>
-              <div>Title case:                    Loquacious D</div>
+              <div>Title case:                    Harry</div>
             </div>
           </div>
         </div>
@@ -1532,7 +1532,7 @@
           </div>
           <div class="code-box">
             <div class="code-box-header"><span>python — splitlines.py</span><span>Multiline Handling</span></div>
-            <div class="code-box-body"><span class="token-var">poem</span> <span class="token-op">=</span> <span class="token-str">"""Loquacious D is
+            <div class="code-box-body"><span class="token-var">poem</span> <span class="token-op">=</span> <span class="token-str">"""Harry is
 just a name but the man
 is stranger than the myth"""</span>
 
@@ -1544,7 +1544,7 @@ is stranger than the myth"""</span>
             <div class="output-box">
               <div class="out-label">Output</div>
               <div>Total lines: 3</div>
-              <div>Line 1:  Loquacious D is</div>
+              <div>Line 1:  Harry is</div>
               <div>Line 2:  just a name but the man</div>
               <div>Line 3:  is stranger than the myth</div>
             </div>
@@ -1640,7 +1640,7 @@ is stranger than the myth"""</span>
             <div class="code-box-body"><span class="token-kw">import</span> <span class="token-var">re</span>
 
 <span class="token-var">handle_pattern</span> <span class="token-op">=</span> <span class="token-str">r'^@[A-Za-z0-9_]{3,}$'</span>
-<span class="token-var">candidates</span> <span class="token-op">=</span> [<span class="token-str">'@the_loquacious_one'</span>, <span class="token-str">'@CATC_Aviation'</span>, <span class="token-str">'@A'</span>, <span class="token-str">'#loquacious'</span>]
+<span class="token-var">candidates</span> <span class="token-op">=</span> [<span class="token-str">'@the_harry_one'</span>, <span class="token-str">'@CATC_Aviation'</span>, <span class="token-str">'@A'</span>, <span class="token-str">'#harry'</span>]
 
 <span class="token-kw">for</span> <span class="token-var">c</span> <span class="token-kw">in</span> <span class="token-var">candidates</span>:
     <span class="token-kw">if</span> <span class="token-var">re</span>.<span class="token-fn">fullmatch</span>(<span class="token-var">handle_pattern</span>, <span class="token-var">c</span>):
@@ -1649,10 +1649,10 @@ is stranger than the myth"""</span>
         <span class="token-fn">print</span>(<span class="token-str">f'{c} is NOT a valid Twitter handle'</span>)</div>
             <div class="output-box">
               <div class="out-label">Output</div>
-              <div>@the_loquacious_one is a valid Twitter handle</div>
+              <div>@the_harry_one is a valid Twitter handle</div>
               <div>@CATC_Aviation is a valid Twitter handle</div>
               <div>@A is NOT a valid Twitter handle</div>
-              <div>#loquacious is NOT a valid Twitter handle</div>
+              <div>#harry is NOT a valid Twitter handle</div>
             </div>
           </div>
         </div>

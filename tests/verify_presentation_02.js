@@ -43,7 +43,7 @@ assert(html.includes('Pseudocode') || html.includes('pseudocode'), 'Must include
 
 // Selection statements
 assert(html.includes('Selection statements') || html.includes('if elif else'), 'Must include selection statements');
-assert(html.includes('Condition is True') && html.includes('Loquacious D'), 'Must include truthiness evaluation');
+assert(html.includes('Condition is True') && html.includes('Harry'), 'Must include truthiness evaluation');
 assert(html.includes('Suite indentation') || html.includes('suite'), 'Must include suite indentation');
 assert(html.includes("'even' if") || html.includes('"even" if'), 'Must include ternary conditional expression');
 assert(html.includes('Logic error') || html.includes('logic error'), 'Must include logic vs syntax error');

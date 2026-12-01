@@ -762,7 +762,7 @@
                 <ul>
                   <li>Any non-zero numeric value (<code class="inline-code">12</code>, <code
                       class="inline-code">-4</code>, <code class="inline-code">3.14</code>)</li>
-                  <li>Any non-empty string (<code class="inline-code">'Loquacious D'</code>, <code
+                  <li>Any non-empty string (<code class="inline-code">'Harry'</code>, <code
                       class="inline-code">' '</code>)</li>
                   <li>Non-empty lists or collections (<code class="inline-code">[1, 2]</code>)</li>
                 </ul>
@@ -780,7 +780,7 @@
     <span class="token-fn">print</span>(<span class="token-str">'Condition is True'</span>)  <span class="token-com"># Non-zero integer is truthy</span>
 
 <span class="token-com"># Non-empty string evaluation</span>
-<span class="token-var">x</span> <span class="token-op">=</span> <span class="token-str">'Loquacious D'</span>
+<span class="token-var">x</span> <span class="token-op">=</span> <span class="token-str">'Harry'</span>
 <span class="token-kw">if</span> <span class="token-var">x</span>:
     <span class="token-fn">print</span>(<span class="token-str">'Condition is True'</span>)  <span class="token-com"># Non-empty string is truthy</span>
 
@@ -1777,7 +1777,7 @@
           </div>
           <div class="code-box">
             <div class="code-box-header"><span>python — object_methods.py</span><span>String Methods</span></div>
-            <div class="code-box-body"><span class="token-var">my_name</span> <span class="token-op">=</span> <span class="token-str">'Loquacious D'</span>
+            <div class="code-box-body"><span class="token-var">my_name</span> <span class="token-op">=</span> <span class="token-str">'Harry'</span>
 
 <span class="token-com"># Calling methods bound to the string object</span>
 <span class="token-fn">print</span>(<span class="token-str">'Original:'</span>, <span class="token-var">my_name</span>)
@@ -1788,10 +1788,10 @@
 <span class="token-fn">print</span>(<span class="token-str">'After methods:'</span>, <span class="token-var">my_name</span>)</div>
             <div class="output-box">
               <div class="out-label">Output</div>
-              <div>Original: Loquacious D</div>
-              <div>Upper: LOQUACIOUS D</div>
-              <div>Lower: loquacious d</div>
-              <div>After methods: Loquacious D</div>
+              <div>Original: Harry</div>
+              <div>Upper: HARRY</div>
+              <div>Lower: harry</div>
+              <div>After methods: Harry</div>
             </div>
           </div>
         </div>
@@ -1816,7 +1816,7 @@
           </div>
           <div class="code-box">
             <div class="code-box-header"><span>python — scope_demo.py</span><span>Variable Scope</span></div>
-            <div class="code-box-body"><span class="token-var">my_global_name</span> <span class="token-op">=</span> <span class="token-str">'Loquacious'</span>
+            <div class="code-box-body"><span class="token-var">my_global_name</span> <span class="token-op">=</span> <span class="token-str">'Harry'</span>
 
 <span class="token-kw">def</span> <span class="token-fn">my_function</span>():
     <span class="token-var">my_local_name</span> <span class="token-op">=</span> <span class="token-str">'Special Local'</span>
@@ -1832,9 +1832,9 @@
 <span class="token-com"># print(my_local_name) # -&gt; NameError: name 'my_local_name' is not defined</span></div>
             <div class="output-box">
               <div class="out-label">Output</div>
-              <div>Inside function (global): Loquacious</div>
+              <div>Inside function (global): Harry</div>
               <div>Inside function (local): Special Local</div>
-              <div>Outside function (global): Loquacious</div>
+              <div>Outside function (global): Harry</div>
             </div>
           </div>
         </div>
@@ -1867,7 +1867,7 @@
               <rect x="35" y="60" width="210" height="70" rx="6" fill="#252526" stroke="#333333" stroke-width="1.5" />
               <text x="48" y="86" fill="#9cdcfe" font-size="12" font-weight="600"
                 font-family="monospace">my_global_name</text>
-              <text x="48" y="112" fill="#ce9178" font-size="13" font-family="monospace">"Loquacious"</text>
+              <text x="48" y="112" fill="#ce9178" font-size="13" font-family="monospace">"Harry"</text>
 
               <rect x="35" y="145" width="210" height="65" rx="6" fill="#252526" stroke="#333333" stroke-width="1.5" />
               <text x="48" y="170" fill="#dcdcaa" font-size="12" font-weight="600"
@@ -1924,14 +1924,14 @@
           </div>
           <div class="code-box">
             <div class="code-box-header"><span>python — global_keyword.py</span><span>global keyword</span></div>
-            <div class="code-box-body"><span class="token-var">my_global_name</span> <span class="token-op">=</span> <span class="token-str">'Loquacious'</span>
+            <div class="code-box-body"><span class="token-var">my_global_name</span> <span class="token-op">=</span> <span class="token-str">'Harry'</span>
 
 <span class="token-com"># Without global keyword: creates local shadow</span>
 <span class="token-kw">def</span> <span class="token-fn">shadow_demo</span>():
     <span class="token-var">my_global_name</span> <span class="token-op">=</span> <span class="token-str">'Temporarily Local'</span>
 
 <span class="token-fn">shadow_demo</span>()
-<span class="token-fn">print</span>(<span class="token-str">'After shadow:'</span>, <span class="token-var">my_global_name</span>)  <span class="token-com"># Still 'Loquacious'</span>
+<span class="token-fn">print</span>(<span class="token-str">'After shadow:'</span>, <span class="token-var">my_global_name</span>)  <span class="token-com"># Still 'Harry'</span>
 
 <span class="token-com"># With global keyword: modifies global namespace</span>
 <span class="token-kw">def</span> <span class="token-fn">convert_to_all_cap</span>():
@@ -1939,11 +1939,11 @@
     <span class="token-var">my_global_name</span> <span class="token-op">=</span> <span class="token-var">my_global_name</span>.<span class="token-fn">upper</span>()
 
 <span class="token-fn">convert_to_all_cap</span>()
-<span class="token-fn">print</span>(<span class="token-str">'After global:'</span>, <span class="token-var">my_global_name</span>)  <span class="token-com"># 'LOQUACIOUS'</span></div>
+<span class="token-fn">print</span>(<span class="token-str">'After global:'</span>, <span class="token-var">my_global_name</span>)  <span class="token-com"># 'HARRY'</span></div>
             <div class="output-box">
               <div class="out-label">Output</div>
-              <div>After shadow: Loquacious</div>
-              <div>After global: LOQUACIOUS</div>
+              <div>After shadow: Harry</div>
+              <div>After global: HARRY</div>
             </div>
           </div>
         </div>
