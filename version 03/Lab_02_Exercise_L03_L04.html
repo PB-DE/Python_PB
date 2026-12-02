@@ -568,6 +568,21 @@
       box-shadow: 0 0 0 2px rgba(var(--accent-rgb), 0.25);
     }
 
+    .fill-blank-multiline {
+      display: block;
+      width: 100%;
+      margin: 0.5rem 0 0.25rem;
+      padding: 0.65rem 0.85rem;
+      border: 1.5px dashed var(--accent);
+      border-radius: 6px;
+      line-height: 1.65;
+      white-space: pre-wrap;
+    }
+
+    .fill-blank-multiline:focus {
+      border-style: solid;
+    }
+
     .print-page-break {
       height: 0;
       margin: 0;
@@ -762,6 +777,12 @@
         display: none !important;
       }
 
+      .fill-blank-multiline {
+        border: 1.5px solid #222222 !important;
+        border-radius: 4px !important;
+        padding: 0.5rem 0.75rem !important;
+      }
+
       .print-page-break {
         page-break-after: always !important;
         break-after: page !important;
@@ -925,8 +946,7 @@ exp3 = (a == <span class="token-num">15</span>) <span class="token-kw">or</span>
 <li><p><strong><code>exp1</code>:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_9" data-placeholder="Click to type..."></span> &amp;nbsp;|&amp;nbsp; <strong><code>exp2</code>:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_10" data-placeholder="Click to type..."></span> &amp;nbsp;|&amp;nbsp; <strong><code>exp3</code>:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_11" data-placeholder="Click to type..."></span></p>
 </li>
 <li><p><strong>Explanation of Short-Circuit Evaluation (<code>exp2</code>):</strong></p>
-<p><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_12" data-placeholder="Click to type..."></span>
-<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_13" data-placeholder="Click to type..."></span></p>
+<p><span class="fill-blank fill-blank-multiline" contenteditable="true" spellcheck="false" data-blank-id="blank_12" data-lines="2" style="min-height: 4.2rem;" data-placeholder="Click to type your answer..."></span></p>
 </li>
 </ul>
 <hr />
@@ -955,8 +975,8 @@ Wake Category: [M] Medium (7,000 kg &lt; MTOW &lt; 136,000 kg)
 </code></pre>
 </div><p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Aircraft MTOW Tested:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_14" data-placeholder="Click to type..."></span> kg</li>
-<li><strong>Wake Category Code &amp; Description:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_15" data-placeholder="Click to type..."></span></li>
+<li><strong>Aircraft MTOW Tested:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_13" data-placeholder="Click to type..."></span> kg</li>
+<li><strong>Wake Category Code &amp; Description:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_14" data-placeholder="Click to type..."></span></li>
 </ul>
 <h3 id="task-2-2-debugging-logic-errors" class="lab-task-heading"><span>Task 2.2: Debugging Logic Errors</span> <span class="pts-badge">10 Pts</span></h3><p>A student submitted the following code intended to assign fuel reserve ratings based on remaining flight time in minutes. It runs without syntax errors, but contains a serious <strong>logic error</strong> in its ordering:</p>
 <div class="code-card">
@@ -985,17 +1005,16 @@ fuel_minutes = <span class="token-num">45</span>
 </div><ol>
 <li><p><strong>(4 Points)</strong> Identify why the status for <code>fuel_minutes = 10</code> or <code>fuel_minutes = 50</code> produces the wrong output.</p>
 <p><strong>Identification of Logic Error:</strong></p>
-<p><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_16" data-placeholder="Click to type..."></span>
-<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_17" data-placeholder="Click to type..."></span></p>
+<p><span class="fill-blank fill-blank-multiline" contenteditable="true" spellcheck="false" data-blank-id="blank_15" data-lines="2" style="min-height: 4.2rem;" data-placeholder="Click to type your answer..."></span></p>
 </li>
 <li><p><strong>(6 Points)</strong> Rewrite the <code>if - elif - else</code> block so that all conditions execute in the correct logical hierarchy.</p>
 <p><strong>Expected Outputs with Correct Logic:</strong></p>
 <ul>
-<li><code>fuel_minutes = 50</code>: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_18" data-placeholder="Click to type..."></span> &amp;nbsp;|&amp;nbsp; <code>fuel_minutes = 35</code>: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_19" data-placeholder="Click to type..."></span></li>
-<li><code>fuel_minutes = 20</code>: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_20" data-placeholder="Click to type..."></span> &amp;nbsp;|&amp;nbsp; <code>fuel_minutes = 10</code>: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_21" data-placeholder="Click to type..."></span></li>
+<li><code>fuel_minutes = 50</code>: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_16" data-placeholder="Click to type..."></span> &amp;nbsp;|&amp;nbsp; <code>fuel_minutes = 35</code>: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_17" data-placeholder="Click to type..."></span></li>
+<li><code>fuel_minutes = 20</code>: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_18" data-placeholder="Click to type..."></span> &amp;nbsp;|&amp;nbsp; <code>fuel_minutes = 10</code>: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_19" data-placeholder="Click to type..."></span></li>
 </ul>
 <p><strong>Corrected Hierarchy / Ordering Explanation:</strong>
-<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_22" data-placeholder="Click to type..."></span></p>
+<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_20" data-placeholder="Click to type..."></span></p>
 </li>
 </ol>
 <hr />
@@ -1012,8 +1031,8 @@ fuel_minutes = <span class="token-num">45</span>
 Unpack the returned tuple into two variables, <code>true_airspeed</code> and <code>mach_number</code>, and display the results formatted to 2 decimal places.</p>
 <p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Calculated TAS:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_23" data-placeholder="Click to type..."></span> knots &amp;nbsp;|&amp;nbsp; <strong>Speed of Sound (<span class="math-inline">a</span>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_24" data-placeholder="Click to type..."></span> knots</li>
-<li><strong>Calculated Mach Number:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_25" data-placeholder="Click to type..."></span> &amp;nbsp;|&amp;nbsp; <strong>Returned Tuple (<code>tas</code>, <code>mach</code>):</strong> <code>(<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_26" data-placeholder="Click to type..."></span>, <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_27" data-placeholder="Click to type..."></span>)</code></li>
+<li><strong>Calculated TAS:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_21" data-placeholder="Click to type..."></span> knots &amp;nbsp;|&amp;nbsp; <strong>Speed of Sound (<span class="math-inline">a</span>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_22" data-placeholder="Click to type..."></span> knots</li>
+<li><strong>Calculated Mach Number:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_23" data-placeholder="Click to type..."></span> &amp;nbsp;|&amp;nbsp; <strong>Returned Tuple (<code>tas</code>, <code>mach</code>):</strong> <code>(<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_24" data-placeholder="Click to type..."></span>, <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_25" data-placeholder="Click to type..."></span>)</code></li>
 </ul>
 <hr />
 <div class="part-header-wrapper"><h2 id="part-4-practical-modeling-runway-assignment-amp-crosswind-limits" class="lab-part-heading"><span>Part 4: Practical Modeling: Runway Assignment &amp; Crosswind Limits</span> <span class="pts-badge">25 Pts</span></h2></div><p>When landing, an aircraft experiences a <strong>Crosswind Component</strong> (<span class="math-inline">V<sub><span class="math-text">cross</span></sub></span>) and a <strong>Headwind Component</strong> (<span class="math-inline">V<sub><span class="math-text">head</span></sub></span>):</p>
@@ -1052,15 +1071,15 @@ Enter wind direction (degrees): 130
 Enter wind speed (knots): 22
 
 --- Dispatch Report ---
-Headwind Component: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_28" data-placeholder="Click to type..."></span> knots
-Crosswind Component: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_29" data-placeholder="Click to type..."></span> knots
-Clearance: CLEARED: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_30" data-placeholder="Click to type..."></span>
+Headwind Component: _____ knots
+Crosswind Component: ______ knots
+Clearance: CLEARED: ______
 </code></pre>
 </div><p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Runway Heading:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_31" data-placeholder="Click to type..."></span> deg &amp;nbsp;|&amp;nbsp; <strong>Wind Direction:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_32" data-placeholder="Click to type..."></span> deg &amp;nbsp;|&amp;nbsp; <strong>Wind Speed:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_33" data-placeholder="Click to type..."></span> kt</li>
-<li><strong>Headwind Component:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_34" data-placeholder="Click to type..."></span> knots &amp;nbsp;|&amp;nbsp; <strong>Crosswind Component:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_35" data-placeholder="Click to type..."></span> knots</li>
-<li><strong>Clearance Status:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_36" data-placeholder="Click to type..."></span></li>
+<li><strong>Runway Heading:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_26" data-placeholder="Click to type..."></span> deg &amp;nbsp;|&amp;nbsp; <strong>Wind Direction:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_27" data-placeholder="Click to type..."></span> deg &amp;nbsp;|&amp;nbsp; <strong>Wind Speed:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_28" data-placeholder="Click to type..."></span> kt</li>
+<li><strong>Headwind Component:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_29" data-placeholder="Click to type..."></span> knots &amp;nbsp;|&amp;nbsp; <strong>Crosswind Component:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_30" data-placeholder="Click to type..."></span> knots</li>
+<li><strong>Clearance Status:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_31" data-placeholder="Click to type..."></span></li>
 </ul>
 <hr />
 <div class="part-header-wrapper"><h2 id="part-5-challenge-task-stochastic-wind-turbulence-simulation" class="lab-part-heading"><span>Part 5: Challenge Task — Stochastic Wind Turbulence Simulation</span> <span class="pts-badge">20 Pts</span></h2></div><p>In Lecture 4, you studied random number generation and dice roll simulation. In aviation engineering, <strong>Monte Carlo simulations</strong> are used to model turbulent wind gusts.</p>
@@ -1097,17 +1116,17 @@ Clearance: CLEARED: <span class="fill-blank" contenteditable="true" spellcheck="
   <pre><code class="language-text">Enter number of approach trials: 5000
 
 --- Monte Carlo Simulation Results ---
-Total Approaches: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_37" data-placeholder="Click to type..."></span>
-Wind Shear Alarms: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_38" data-placeholder="Click to type..."></span>
-Empirical Alarm Probability: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_39" data-placeholder="Click to type..."></span>%
-Safety Assessment: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_40" data-placeholder="Click to type..."></span>
+Total Approaches: _____
+Wind Shear Alarms: _____
+Empirical Alarm Probability: ______%
+Safety Assessment: ______
 </code></pre>
 </div><p><em>(If <span class="math-inline">P(<span class="math-text">Alarm</span>) > 20%</span>, display <code>&quot;HIGH CAUTION&quot;</code>; otherwise display <code>&quot;NORMAL OPERATIONS&quot;</code>).</em></p>
 <p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Total Approaches (<span class="math-inline">N</span>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_41" data-placeholder="Click to type..."></span> &amp;nbsp;|&amp;nbsp; <strong>Wind Shear Alarms:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_42" data-placeholder="Click to type..."></span></li>
-<li><strong>Empirical Alarm Probability (<span class="math-inline">P(<span class="math-text">Alarm</span>)</span>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_43" data-placeholder="Click to type..."></span>%</li>
-<li><strong>Safety Assessment Message:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_44" data-placeholder="Click to type..."></span></li>
+<li><strong>Total Approaches (<span class="math-inline">N</span>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_32" data-placeholder="Click to type..."></span> &amp;nbsp;|&amp;nbsp; <strong>Wind Shear Alarms:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_33" data-placeholder="Click to type..."></span></li>
+<li><strong>Empirical Alarm Probability (<span class="math-inline">P(<span class="math-text">Alarm</span>)</span>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_34" data-placeholder="Click to type..."></span>%</li>
+<li><strong>Safety Assessment Message:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_35" data-placeholder="Click to type..."></span></li>
 </ul>
 <p>&lt;style&gt;
 .katex .sqrt svg { max-width: 100% !important; }

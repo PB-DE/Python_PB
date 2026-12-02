@@ -568,6 +568,21 @@
       box-shadow: 0 0 0 2px rgba(var(--accent-rgb), 0.25);
     }
 
+    .fill-blank-multiline {
+      display: block;
+      width: 100%;
+      margin: 0.5rem 0 0.25rem;
+      padding: 0.65rem 0.85rem;
+      border: 1.5px dashed var(--accent);
+      border-radius: 6px;
+      line-height: 1.65;
+      white-space: pre-wrap;
+    }
+
+    .fill-blank-multiline:focus {
+      border-style: solid;
+    }
+
     .print-page-break {
       height: 0;
       margin: 0;
@@ -762,6 +777,12 @@
         display: none !important;
       }
 
+      .fill-blank-multiline {
+        border: 1.5px solid #222222 !important;
+        border-radius: 4px !important;
+        padding: 0.5rem 0.75rem !important;
+      }
+
       .print-page-break {
         page-break-after: always !important;
         break-after: page !important;
@@ -888,8 +909,7 @@ WP03,11:05,FL350,420
 </ol>
 <p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><em>\</em><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_7" data-placeholder="Click to type..."></span>
-<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_8" data-placeholder="Click to type..."></span></li>
+<li><span class="fill-blank fill-blank-multiline" contenteditable="true" spellcheck="false" data-blank-id="blank_7" data-lines="2" style="min-height: 4.2rem;" data-placeholder="Click to type your answer..."></span></li>
 </ul>
 <hr />
 <div class="part-header-wrapper"><h2 id="part-2-json-data-interchange-amp-state-serialization" class="lab-part-heading"><span>Part 2: JSON Data Interchange &amp; State Serialization</span> <span class="pts-badge">20 Pts</span></h2></div><h3 id="task-2-1-exporting-flight-dispatch-plan-to-json" class="lab-task-heading"><span>Task 2.1: Exporting Flight Dispatch Plan to JSON</span> <span class="pts-badge">10 Pts</span></h3><p>Given the following flight operational plan:</p>
@@ -924,8 +944,8 @@ WP03,11:05,FL350,420
 <p><strong>Student Answer / Program Output:</strong></p>
 <ul>
 <li><strong>JSON File Generated:</strong> <code>flight_plan.json</code></li>
-<li><strong>Destination Airport Code:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_9" data-placeholder="Click to type..."></span></li>
-<li><strong>Alternate Airports List:</strong> <code><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_10" data-placeholder="Click to type..."></span></code></li>
+<li><strong>Destination Airport Code:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_8" data-placeholder="Click to type..."></span></li>
+<li><strong>Alternate Airports List:</strong> <code><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_9" data-placeholder="Click to type..."></span></code></li>
 </ul>
 <h3 id="task-2-2-updating-json-records" class="lab-task-heading"><span>Task 2.2: Updating JSON Records</span> <span class="pts-badge">10 Pts</span></h3><p>Write code to:</p>
 <ol>
@@ -935,8 +955,8 @@ WP03,11:05,FL350,420
 </ol>
 <p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Updated <code>alternate_airports</code>:</strong> <code><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_11" data-placeholder="Click to type..."></span></code></li>
-<li><strong>Updated <code>fuel_required_kg</code>:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_12" data-placeholder="Click to type..."></span> kg</li>
+<li><strong>Updated <code>alternate_airports</code>:</strong> <code><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_10" data-placeholder="Click to type..."></span></code></li>
+<li><strong>Updated <code>fuel_required_kg</code>:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_11" data-placeholder="Click to type..."></span> kg</li>
 </ul>
 <hr />
 <div class="part-header-wrapper"><h2 id="part-3-oop-fundamentals-classes-amp-instance-variables" class="lab-part-heading"><span>Part 3: OOP Fundamentals — Classes &amp; Instance Variables</span> <span class="pts-badge">20 Pts</span></h2></div><h3 id="task-3-1-defining-the-code-airport-code-class" class="lab-task-heading"><span>Task 3.1: Defining the <code>Airport</code> Class</span> <span class="pts-badge">10 Pts</span></h3><p>Define a class named <code>Airport</code> that represents a civil aerodrome:</p>
@@ -956,8 +976,8 @@ WP03,11:05,FL350,420
 <p>Call and print the <code>.get_info()</code> method for both objects. Demonstrate that modifying Airport 1 does not alter Airport 2.</p>
 <p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Airport 1 Info (<code>.get_info()</code>):</strong><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_13" data-placeholder="Click to type..."></span></li>
-<li><strong>Airport 2 Info (<code>.get_info()</code>):</strong><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_14" data-placeholder="Click to type..."></span></li>
+<li><strong>Airport 1 Info (<code>.get_info()</code>):</strong><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_12" data-placeholder="Click to type..."></span></li>
+<li><strong>Airport 2 Info (<code>.get_info()</code>):</strong><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_13" data-placeholder="Click to type..."></span></li>
 </ul>
 <hr />
 <div class="part-header-wrapper"><h2 id="part-4-practical-modeling-code-aircraft-code-flight-telemetry-engine" class="lab-part-heading"><span>Part 4: Practical Modeling: <code>Aircraft</code> Flight Telemetry Engine</span> <span class="pts-badge">25 Pts</span></h2></div><p>Design an engineering class named <code>Aircraft</code> that models dynamic flight physics and fuel consumption.</p>
@@ -1024,10 +1044,10 @@ Remaining Fuel: 3,300.0 kg
 </code></pre>
 </div><p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Climb Phase Fuel Burned:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_15" data-placeholder="Click to type..."></span> kg</li>
-<li><strong>Cruise Distance Covered:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_16" data-placeholder="Click to type..."></span> NM</li>
-<li><strong>Cruise Fuel Burned:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_17" data-placeholder="Click to type..."></span> kg</li>
-<li><strong>Remaining Fuel:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_18" data-placeholder="Click to type..."></span> kg</li>
+<li><strong>Climb Phase Fuel Burned:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_14" data-placeholder="Click to type..."></span> kg</li>
+<li><strong>Cruise Distance Covered:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_15" data-placeholder="Click to type..."></span> NM</li>
+<li><strong>Cruise Fuel Burned:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_16" data-placeholder="Click to type..."></span> kg</li>
+<li><strong>Remaining Fuel:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_17" data-placeholder="Click to type..."></span> kg</li>
 </ul>
 <hr />
 <div class="part-header-wrapper"><h2 id="part-5-challenge-task-flight-dispatch-manager" class="lab-part-heading"><span>Part 5: Challenge Task — Flight Dispatch Manager</span> <span class="pts-badge">20 Pts</span></h2></div><p>Combine <strong>OOP</strong>, <strong>File I/O</strong>, and <strong>Exception Handling</strong> by creating a class <code>FlightDispatcher</code>:</p>
@@ -1075,10 +1095,10 @@ Active Track 2: BKP202 | Alt: 0 ft | Fuel: 4500.0 kg
 </code></pre>
 </div><p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Manifest Export Message:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_19" data-placeholder="Click to type..."></span></li>
-<li><strong>Manifest Reload Message:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_20" data-placeholder="Click to type..."></span></li>
-<li><strong>Active Track 1 Status:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_21" data-placeholder="Click to type..."></span></li>
-<li><strong>Active Track 2 Status:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_22" data-placeholder="Click to type..."></span></li>
+<li><strong>Manifest Export Message:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_18" data-placeholder="Click to type..."></span></li>
+<li><strong>Manifest Reload Message:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_19" data-placeholder="Click to type..."></span></li>
+<li><strong>Active Track 1 Status:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_20" data-placeholder="Click to type..."></span></li>
+<li><strong>Active Track 2 Status:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_21" data-placeholder="Click to type..."></span></li>
 </ul>
 
   </main>

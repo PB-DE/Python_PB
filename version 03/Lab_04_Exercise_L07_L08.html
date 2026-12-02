@@ -568,6 +568,21 @@
       box-shadow: 0 0 0 2px rgba(var(--accent-rgb), 0.25);
     }
 
+    .fill-blank-multiline {
+      display: block;
+      width: 100%;
+      margin: 0.5rem 0 0.25rem;
+      padding: 0.65rem 0.85rem;
+      border: 1.5px dashed var(--accent);
+      border-radius: 6px;
+      line-height: 1.65;
+      white-space: pre-wrap;
+    }
+
+    .fill-blank-multiline:focus {
+      border-style: solid;
+    }
+
     .print-page-break {
       height: 0;
       margin: 0;
@@ -762,6 +777,12 @@
         display: none !important;
       }
 
+      .fill-blank-multiline {
+        border: 1.5px solid #222222 !important;
+        border-radius: 4px !important;
+        padding: 0.5rem 0.75rem !important;
+      }
+
       .print-page-break {
         page-break-after: always !important;
         break-after: page !important;
@@ -944,21 +965,19 @@ arr_2d = np.array([[<span class="token-num">120</span>, <span class="token-num">
 </li>
 <li><p><strong>(6 Points)</strong> Explain in your own words (in a comment) why <code>arr_1d.shape</code> returns <code>(5,)</code> while <code>arr_2d.shape</code> returns <code>(1, 5)</code>, and what difference this makes when performing matrix algebra.</p>
 <p><strong>Student Explanation:</strong></p>
-<p><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_20" data-placeholder="Click to type..."></span>
-<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_21" data-placeholder="Click to type..."></span>
-<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_22" data-placeholder="Click to type..."></span></p>
+<p><span class="fill-blank fill-blank-multiline" contenteditable="true" spellcheck="false" data-blank-id="blank_20" data-lines="3" style="min-height: 5.7rem;" data-placeholder="Click to type your answer..."></span></p>
 </li>
 </ol>
 <h3 id="task-2-2-array-generation-helpers" class="lab-task-heading"><span>Task 2.2: Array Generation Helpers</span> <span class="pts-badge">10 Pts</span></h3><p>Use NumPy built-in helper functions to generate:</p>
 <ol>
 <li><p>A 1-D array of 8 equidistant calibration test frequencies between <span class="math-inline">118.0<span class="math-text"> MHz</span></span> and <span class="math-inline">136.0<span class="math-text"> MHz</span></span> (use <code>np.linspace</code>).</p>
-<p><strong>Array Output:</strong> <code><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_23" data-placeholder="Click to type..."></span></code></p>
+<p><strong>Array Output:</strong> <code><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_21" data-placeholder="Click to type..."></span></code></p>
 </li>
 <li><p>A <span class="math-inline">3 &times; 4</span> 2-D array of zeros with data type <code>float64</code> (use <code>np.zeros</code>).</p>
-<p><strong>Shape:</strong> <code>(<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_24" data-placeholder="Click to type..."></span>, <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_25" data-placeholder="Click to type..."></span>)</code> &amp;nbsp;|&amp;nbsp; <strong>Dtype:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_26" data-placeholder="Click to type..."></span></p>
+<p><strong>Shape:</strong> <code>(<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_22" data-placeholder="Click to type..."></span>, <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_23" data-placeholder="Click to type..."></span>)</code> &amp;nbsp;|&amp;nbsp; <strong>Dtype:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_24" data-placeholder="Click to type..."></span></p>
 </li>
 <li><p>A <span class="math-inline">4 &times; 4</span> identity matrix representing an aircraft rotation state space (use <code>np.eye</code>).</p>
-<p><strong>Shape:</strong> <code>(<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_27" data-placeholder="Click to type..."></span>, <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_28" data-placeholder="Click to type..."></span>)</code> &amp;nbsp;|&amp;nbsp; <strong>Diagonal Elements:</strong> <code><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_29" data-placeholder="Click to type..."></span></code></p>
+<p><strong>Shape:</strong> <code>(<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_25" data-placeholder="Click to type..."></span>, <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_26" data-placeholder="Click to type..."></span>)</code> &amp;nbsp;|&amp;nbsp; <strong>Diagonal Elements:</strong> <code><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_27" data-placeholder="Click to type..."></span></code></p>
 </li>
 </ol>
 <hr />
@@ -982,9 +1001,9 @@ arr_2d = np.array([[<span class="token-num">120</span>, <span class="token-num">
 </ol>
 <p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Vectorized Expression:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_30" data-placeholder="Click to type..."></span></li>
+<li><strong>Vectorized Expression:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_28" data-placeholder="Click to type..."></span></li>
 <li><strong>Sample Conversions (knots <span class="math-inline">&rarr;</span> m/s):</strong><ul>
-<li>110.0 kt = <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_31" data-placeholder="Click to type..."></span> m/s &amp;nbsp;|&amp;nbsp; 250.0 kt = <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_32" data-placeholder="Click to type..."></span> m/s &amp;nbsp;|&amp;nbsp; 480.0 kt = <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_33" data-placeholder="Click to type..."></span> m/s</li>
+<li>110.0 kt = <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_29" data-placeholder="Click to type..."></span> m/s &amp;nbsp;|&amp;nbsp; 250.0 kt = <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_30" data-placeholder="Click to type..."></span> m/s &amp;nbsp;|&amp;nbsp; 480.0 kt = <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_31" data-placeholder="Click to type..."></span> m/s</li>
 </ul>
 </li>
 </ul>
@@ -996,9 +1015,9 @@ arr_2d = np.array([[<span class="token-num">120</span>, <span class="token-num">
 </ol>
 <p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Boolean Mask Result:</strong> <code>[<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_34" data-placeholder="Click to type..."></span>]</code></li>
-<li><strong>Extracted High-Speed Values (&gt; 250 kt):</strong> <code>[<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_35" data-placeholder="Click to type..."></span>]</code></li>
-<li><strong>Violation Percentage:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_36" data-placeholder="Click to type..."></span>%</li>
+<li><strong>Boolean Mask Result:</strong> <code>[<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_32" data-placeholder="Click to type..."></span>]</code></li>
+<li><strong>Extracted High-Speed Values (&gt; 250 kt):</strong> <code>[<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_33" data-placeholder="Click to type..."></span>]</code></li>
+<li><strong>Violation Percentage:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_34" data-placeholder="Click to type..."></span>%</li>
 </ul>
 <hr />
 <div class="part-header-wrapper"><h2 id="part-4-practical-modeling-runway-elevation-matrix-analysis" class="lab-part-heading"><span>Part 4: Practical Modeling: Runway Elevation Matrix Analysis</span> <span class="pts-badge">25 Pts</span></h2></div><p>A LIDAR survey scans the surface elevation (in meters above sea level) across a <span class="math-inline">4 &times; 6</span> grid along Runway 19L:</p>
@@ -1048,21 +1067,21 @@ arr_2d = np.array([[<span class="token-num">120</span>, <span class="token-num">
     </button>
   </div>
   <pre><code class="language-text">Runway Grid Shape: (_, _) | Total Survey Points: __
-Minimum Elevation: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_37" data-placeholder="Click to type..."></span> m
-Maximum Elevation: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_38" data-placeholder="Click to type..."></span> m
-Longitudinal Station Means (Cols): [<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_39" data-placeholder="Click to type..."></span>] m
-Lateral Profile Means (Rows): [<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_40" data-placeholder="Click to type..."></span>] m
-Longitudinal Gradient (Station 0 to 5): <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_41" data-placeholder="Click to type..."></span> m
-Safety Inspection: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_42" data-placeholder="Click to type..."></span>
+Minimum Elevation: ____ m
+Maximum Elevation: ____ m
+Longitudinal Station Means (Cols): [__________________________________] m
+Lateral Profile Means (Rows): [_______________________] m
+Longitudinal Gradient (Station 0 to 5): ______ m
+Safety Inspection: ___________________________________
 </code></pre>
 </div><p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Runway Grid Dimensions:</strong> Shape = <code>(<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_43" data-placeholder="Click to type..."></span>, <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_44" data-placeholder="Click to type..."></span>)</code> &amp;nbsp;|&amp;nbsp; Total Survey Points = <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_45" data-placeholder="Click to type..."></span></li>
-<li><strong>Elevation Range:</strong> Min = <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_46" data-placeholder="Click to type..."></span> m &amp;nbsp;|&amp;nbsp; Max = <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_47" data-placeholder="Click to type..."></span> m</li>
-<li><strong>Longitudinal Means (Cols, Axis 0):</strong> <code>[<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_48" data-placeholder="Click to type..."></span>]</code> m</li>
-<li><strong>Lateral Profile Means (Rows, Axis 1):</strong> <code>[<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_49" data-placeholder="Click to type..."></span>]</code> m</li>
-<li><strong>Longitudinal Gradient (<span class="math-inline">&Delta; h</span>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_50" data-placeholder="Click to type..."></span> m</li>
-<li><strong>Hazard Inspection Status:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_51" data-placeholder="Click to type..."></span></li>
+<li><strong>Runway Grid Dimensions:</strong> Shape = <code>(<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_35" data-placeholder="Click to type..."></span>, <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_36" data-placeholder="Click to type..."></span>)</code> &amp;nbsp;|&amp;nbsp; Total Survey Points = <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_37" data-placeholder="Click to type..."></span></li>
+<li><strong>Elevation Range:</strong> Min = <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_38" data-placeholder="Click to type..."></span> m &amp;nbsp;|&amp;nbsp; Max = <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_39" data-placeholder="Click to type..."></span> m</li>
+<li><strong>Longitudinal Means (Cols, Axis 0):</strong> <code>[<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_40" data-placeholder="Click to type..."></span>]</code> m</li>
+<li><strong>Lateral Profile Means (Rows, Axis 1):</strong> <code>[<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_41" data-placeholder="Click to type..."></span>]</code> m</li>
+<li><strong>Longitudinal Gradient (<span class="math-inline">&Delta; h</span>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_42" data-placeholder="Click to type..."></span> m</li>
+<li><strong>Hazard Inspection Status:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_43" data-placeholder="Click to type..."></span></li>
 </ul>
 <div class="part-header-wrapper"><h2 id="part-5-challenge-task-raw-telemetry-stream-parser-amp-sensor-grid" class="lab-part-heading"><span>Part 5: Challenge Task — Raw Telemetry Stream Parser &amp; Sensor Grid</span> <span class="pts-badge">20 Pts</span></h2></div><p>A ground radar telemetry receiver outputs a continuous formatted data stream as comma-separated text strings for 3 aircraft targets:</p>
 <div class="code-card">
@@ -1117,9 +1136,9 @@ Fastest Track: SIA122 at 482.00 kts
 </code></pre>
 </div><p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Extracted 2-D NumPy Array Shape:</strong> <code>(<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_52" data-placeholder="Click to type..."></span>, <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_53" data-placeholder="Click to type..."></span>)</code></li>
-<li><strong>Mean Radar Altitude:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_54" data-placeholder="Click to type..."></span> ft</li>
-<li><strong>Fastest Track:</strong> Callsign = <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_55" data-placeholder="Click to type..."></span> &amp;nbsp;|&amp;nbsp; Speed = <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_56" data-placeholder="Click to type..."></span> kts</li>
+<li><strong>Extracted 2-D NumPy Array Shape:</strong> <code>(<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_44" data-placeholder="Click to type..."></span>, <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_45" data-placeholder="Click to type..."></span>)</code></li>
+<li><strong>Mean Radar Altitude:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_46" data-placeholder="Click to type..."></span> ft</li>
+<li><strong>Fastest Track:</strong> Callsign = <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_47" data-placeholder="Click to type..."></span> &amp;nbsp;|&amp;nbsp; Speed = <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_48" data-placeholder="Click to type..."></span> kts</li>
 </ul>
 
   </main>

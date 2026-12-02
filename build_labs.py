@@ -313,15 +313,46 @@ def render_lab_body(md_text):
         else:
             html_out = html_out.replace(key, val)
 
-    # 5. Transform fill blanks
+    # 5. Transform fill blanks (protect <pre>...</pre> code/example-run blocks first)
+    code_store = {}
+    code_counter = 0
+
+    def stash_pre(m):
+        nonlocal code_counter
+        key = f"XYZPREBLOCK{code_counter}XYZ"
+        code_counter += 1
+        code_store[key] = m.group(0)
+        return key
+
+    html_out = re.sub(r"<pre>[\s\S]*?</pre>", stash_pre, html_out)
+
     blank_idx = 0
-    def repl_blank(m):
+    multi_pattern = r"(?:\\?_){20,}(?:[ \t]*(?:<br\s*/?>)?[ \t]*\n[ \t]*(?:\\?_){20,})+"
+    single_pattern = r"(?:\\?_){4,}"
+    combined_pattern = rf"({multi_pattern})|({single_pattern})"
+
+    def repl_any_blank(m):
         nonlocal blank_idx
         b_id = f"blank_{blank_idx}"
         blank_idx += 1
-        return f'<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="{b_id}" data-placeholder="Click to type..."></span>'
+        if m.group(1) is not None:
+            line_count = len(re.findall(r"(?:\\?_){20,}", m.group(1)))
+            height_rem = max(4.2, line_count * 1.9)
+            return (
+                f'<span class="fill-blank fill-blank-multiline" contenteditable="true" '
+                f'spellcheck="false" data-blank-id="{b_id}" data-lines="{line_count}" '
+                f'style="min-height: {height_rem:.1f}rem;" '
+                f'data-placeholder="Click to type your answer..."></span>'
+            )
+        return (
+            f'<span class="fill-blank" contenteditable="true" spellcheck="false" '
+            f'data-blank-id="{b_id}" data-placeholder="Click to type..."></span>'
+        )
 
-    html_out = re.sub(r'(?:\\?_{4,})+', repl_blank, html_out)
+    html_out = re.sub(combined_pattern, repl_any_blank, html_out)
+
+    for key, val in code_store.items():
+        html_out = html_out.replace(key, val)
 
     # 6. Preserve print page break
     html_out = html_out.replace('&lt;div style=&quot;page-break-after: always;&quot;&gt;&lt;/div&gt;', '<div class="print-page-break" style="page-break-after: always;"></div>')
@@ -921,6 +952,21 @@ def build_lab_html(lab_id, meta):
       box-shadow: 0 0 0 2px rgba(var(--accent-rgb), 0.25);
     }}
 
+    .fill-blank-multiline {{
+      display: block;
+      width: 100%;
+      margin: 0.5rem 0 0.25rem;
+      padding: 0.65rem 0.85rem;
+      border: 1.5px dashed var(--accent);
+      border-radius: 6px;
+      line-height: 1.65;
+      white-space: pre-wrap;
+    }}
+
+    .fill-blank-multiline:focus {{
+      border-style: solid;
+    }}
+
     .print-page-break {{
       height: 0;
       margin: 0;
@@ -1113,6 +1159,12 @@ def build_lab_html(lab_id, meta):
 
       .fill-blank:empty::before {{
         display: none !important;
+      }}
+
+      .fill-blank-multiline {{
+        border: 1.5px solid #222222 !important;
+        border-radius: 4px !important;
+        padding: 0.5rem 0.75rem !important;
       }}
 
       .print-page-break {{

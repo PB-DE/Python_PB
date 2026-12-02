@@ -568,6 +568,21 @@
       box-shadow: 0 0 0 2px rgba(var(--accent-rgb), 0.25);
     }
 
+    .fill-blank-multiline {
+      display: block;
+      width: 100%;
+      margin: 0.5rem 0 0.25rem;
+      padding: 0.65rem 0.85rem;
+      border: 1.5px dashed var(--accent);
+      border-radius: 6px;
+      line-height: 1.65;
+      white-space: pre-wrap;
+    }
+
+    .fill-blank-multiline:focus {
+      border-style: solid;
+    }
+
     .print-page-break {
       height: 0;
       margin: 0;
@@ -762,6 +777,12 @@
         display: none !important;
       }
 
+      .fill-blank-multiline {
+        border: 1.5px solid #222222 !important;
+        border-radius: 4px !important;
+        padding: 0.5rem 0.75rem !important;
+      }
+
       .print-page-break {
         page-break-after: always !important;
         break-after: page !important;
@@ -916,12 +937,11 @@ runway_list[<span class="token-num">0</span>] = <span class="token-str">&quot;01
 </div><ol>
 <li><p>Explain in a comment why modifying <code>runway_list[0]</code> succeeds, but <code>runway_tuple[0] = &quot;01R&quot;</code> throws a <code>TypeError</code>.</p>
 <p><strong>Student Explanation:</strong></p>
-<p><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_16" data-placeholder="Click to type..."></span>
-<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_17" data-placeholder="Click to type..."></span></p>
+<p><span class="fill-blank fill-blank-multiline" contenteditable="true" spellcheck="false" data-blank-id="blank_16" data-lines="2" style="min-height: 4.2rem;" data-placeholder="Click to type your answer..."></span></p>
 </li>
 <li><p>Demonstrate how to append <code>&quot;27R&quot;</code> to <code>runway_list</code> using <code>.append()</code> or <code>+=</code>.</p>
-<p><strong>Code Statement:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_18" data-placeholder="Click to type..."></span>
-<strong>Updated <code>runway_list</code>:</strong> <code><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_19" data-placeholder="Click to type..."></span></code></p>
+<p><strong>Code Statement:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_17" data-placeholder="Click to type..."></span>
+<strong>Updated <code>runway_list</code>:</strong> <code><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_18" data-placeholder="Click to type..."></span></code></p>
 </li>
 </ol>
 <hr />
@@ -958,20 +978,20 @@ runway_list[<span class="token-num">0</span>] = <span class="token-str">&quot;01
       <span>Copy</span>
     </button>
   </div>
-  <pre><code class="language-text">Total Flow Sum: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_20" data-placeholder="Click to type..."></span> GPH
-Average Fuel Flow: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_21" data-placeholder="Click to type..."></span> GPH
-Max Fuel Flow: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_22" data-placeholder="Click to type..."></span> GPH
-Min Fuel Flow: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_23" data-placeholder="Click to type..."></span> GPH
+  <pre><code class="language-text">Total Flow Sum: ______ GPH
+Average Fuel Flow: ______ GPH
+Max Fuel Flow: ______ GPH
+Min Fuel Flow: ______ GPH
 </code></pre>
 </div><p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><p><strong>Total Flow Sum:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_24" data-placeholder="Click to type..."></span> GPH</p>
+<li><p><strong>Total Flow Sum:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_19" data-placeholder="Click to type..."></span> GPH</p>
 </li>
-<li><p><strong>Average Fuel Flow:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_25" data-placeholder="Click to type..."></span> GPH</p>
+<li><p><strong>Average Fuel Flow:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_20" data-placeholder="Click to type..."></span> GPH</p>
 </li>
-<li><p><strong>Max Fuel Flow:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_26" data-placeholder="Click to type..."></span> GPH</p>
+<li><p><strong>Max Fuel Flow:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_21" data-placeholder="Click to type..."></span> GPH</p>
 </li>
-<li><p><strong>Min Fuel Flow:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_27" data-placeholder="Click to type..."></span> GPH</p>
+<li><p><strong>Min Fuel Flow:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_22" data-placeholder="Click to type..."></span> GPH</p>
 </li>
 <li></li>
 </ul>
@@ -979,9 +999,9 @@ Min Fuel Flow: <span class="fill-blank" contenteditable="true" spellcheck="false
 Use <code>range()</code> inside a loop to generate and append these altitude targets into a new empty list <code>step_climb = []</code>. Display the resulting list and its length using <code>len()</code>.</p>
 <p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong><code>range()</code> Parameters Used:</strong> <code>range(<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_28" data-placeholder="Click to type..."></span>, <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_29" data-placeholder="Click to type..."></span>, <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_30" data-placeholder="Click to type..."></span>)</code></li>
-<li><strong>Generated <code>step_climb</code> List:</strong> <code><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_31" data-placeholder="Click to type..."></span></code></li>
-<li><strong>List Length (<code>len(step_climb)</code>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_32" data-placeholder="Click to type..."></span> readings</li>
+<li><strong><code>range()</code> Parameters Used:</strong> <code>range(<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_23" data-placeholder="Click to type..."></span>, <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_24" data-placeholder="Click to type..."></span>, <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_25" data-placeholder="Click to type..."></span>)</code></li>
+<li><strong>Generated <code>step_climb</code> List:</strong> <code><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_26" data-placeholder="Click to type..."></span></code></li>
+<li><strong>List Length (<code>len(step_climb)</code>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_27" data-placeholder="Click to type..."></span> readings</li>
 </ul>
 <hr />
 <div class="part-header-wrapper"><h2 id="part-3-dictionaries-key-value-mapping-amp-safe-lookups" class="lab-part-heading"><span>Part 3: Dictionaries — Key-Value Mapping &amp; Safe Lookups</span> <span class="pts-badge">20 Pts</span></h2></div><h3 id="task-3-1-airport-fleet-registry" class="lab-task-heading"><span>Task 3.1: Airport Fleet Registry</span> <span class="pts-badge">10 Pts</span></h3><p>Create a Python dictionary representing an airline fleet at a base hub:</p>
@@ -1010,8 +1030,8 @@ Use <code>range()</code> inside a loop to generate and append these altitude tar
 </ol>
 <p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Updated Status for TG-402:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_33" data-placeholder="Click to type..."></span></li>
-<li><strong>Added TG-404 Entry:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_34" data-placeholder="Click to type..."></span></li>
+<li><strong>Updated Status for TG-402:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_28" data-placeholder="Click to type..."></span></li>
+<li><strong>Added TG-404 Entry:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_29" data-placeholder="Click to type..."></span></li>
 </ul>
 <h3 id="task-3-2-safe-lookup-with-code-get-code" class="lab-task-heading"><span>Task 3.2: Safe Lookup with <code>.get()</code></span> <span class="pts-badge">10 Pts</span></h3><p>Write a prompt where the user inputs an aircraft callsign (e.g., <code>TG-999</code>). Use <code>fleet.get(callsign, None)</code> to look up the aircraft.</p>
 <ul>
@@ -1020,8 +1040,8 @@ Use <code>range()</code> inside a loop to generate and append these altitude tar
 </ul>
 <p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Successful Lookup Output (e.g., TG-401):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_35" data-placeholder="Click to type..."></span></li>
-<li><strong>Non-existent Lookup Output (e.g., TG-999):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_36" data-placeholder="Click to type..."></span></li>
+<li><strong>Successful Lookup Output (e.g., TG-401):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_30" data-placeholder="Click to type..."></span></li>
+<li><strong>Non-existent Lookup Output (e.g., TG-999):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_31" data-placeholder="Click to type..."></span></li>
 </ul>
 <hr />
 <div class="part-header-wrapper"><h2 id="part-4-practical-modeling-weight-amp-balance-manifest" class="lab-part-heading"><span>Part 4: Practical Modeling: Weight &amp; Balance Manifest</span> <span class="pts-badge">25 Pts</span></h2></div><p>Before departure, flight dispatchers calculate the total payload and center-of-gravity moment for cargo zones.</p>
@@ -1076,17 +1096,17 @@ Use <code>range()</code> inside a loop to generate and append these altitude tar
 - Zone D (Aft): 980.0 kg | Arm: 28.5 m | Moment: 27930.0 kg-m
 
 --- Load Summary ---
-Total Cargo Weight: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_37" data-placeholder="Click to type..."></span> kg
-Total Moment: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_38" data-placeholder="Click to type..."></span> kg-m
-Calculated CG Location: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_39" data-placeholder="Click to type..."></span> meters
-Trim Status: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_40" data-placeholder="Click to type..."></span>
+Total Cargo Weight: ______ kg
+Total Moment: ______ kg-m
+Calculated CG Location: ______ meters
+Trim Status: ______
 </code></pre>
 </div><p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Total Cargo Weight:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_41" data-placeholder="Click to type..."></span> kg</li>
-<li><strong>Total Cargo Moment:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_42" data-placeholder="Click to type..."></span> kg-m</li>
-<li><strong>Calculated CG Location:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_43" data-placeholder="Click to type..."></span> meters</li>
-<li><strong>Trim Status Evaluation:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_44" data-placeholder="Click to type..."></span></li>
+<li><strong>Total Cargo Weight:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_32" data-placeholder="Click to type..."></span> kg</li>
+<li><strong>Total Cargo Moment:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_33" data-placeholder="Click to type..."></span> kg-m</li>
+<li><strong>Calculated CG Location:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_34" data-placeholder="Click to type..."></span> meters</li>
+<li><strong>Trim Status Evaluation:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_35" data-placeholder="Click to type..."></span></li>
 </ul>
 <div class="part-header-wrapper"><h2 id="part-5-challenge-task-flight-waypoint-analyzer-with-sets" class="lab-part-heading"><span>Part 5: Challenge Task — Flight Waypoint Analyzer with Sets</span> <span class="pts-badge">20 Pts</span></h2></div><p>Air navigation waypoints define flight paths across different Flight Information Regions (FIRs). Two flight plans share overlapping navigation corridors:</p>
 <div class="code-card">
@@ -1123,19 +1143,19 @@ flight_B_waypoints = [<span class="token-str">&quot;CNX&quot;</span>, <span clas
       <span>Copy</span>
     </button>
   </div>
-  <pre><code class="language-text">Shared Intersecting Waypoints: {<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_45" data-placeholder="Click to type..."></span>}
-Waypoints Unique to Flight A: {<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_46" data-placeholder="Click to type..."></span>}
-Total Consolidated Waypoints: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_47" data-placeholder="Click to type..."></span> waypoints
-Waypoint Pair {&#x27;BETNO&#x27;, &#x27;DOSEN&#x27;} in Flight A: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_48" data-placeholder="Click to type..."></span>
-Waypoint Pair {&#x27;BETNO&#x27;, &#x27;DOSEN&#x27;} in Flight B: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_49" data-placeholder="Click to type..."></span>
+  <pre><code class="language-text">Shared Intersecting Waypoints: {_____}
+Waypoints Unique to Flight A: {______}
+Total Consolidated Waypoints: ______ waypoints
+Waypoint Pair {&#x27;BETNO&#x27;, &#x27;DOSEN&#x27;} in Flight A: ______
+Waypoint Pair {&#x27;BETNO&#x27;, &#x27;DOSEN&#x27;} in Flight B: ______
 </code></pre>
 </div><p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Shared Waypoints (Intersection <code>&amp;</code>):</strong> <code><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_50" data-placeholder="Click to type..."></span></code></li>
-<li><strong>Unique to Flight A (Difference <code>-</code>):</strong> <code><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_51" data-placeholder="Click to type..."></span></code></li>
-<li><strong>Total Consolidated Waypoints (Union <code>|</code> Count):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_52" data-placeholder="Click to type..."></span> waypoints</li>
-<li><strong>Subset Check <code>{&quot;BETNO&quot;, &quot;DOSEN&quot;}</code> in Flight A:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_53" data-placeholder="Click to type..."></span></li>
-<li><strong>Subset Check <code>{&quot;BETNO&quot;, &quot;DOSEN&quot;}</code> in Flight B:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_54" data-placeholder="Click to type..."></span></li>
+<li><strong>Shared Waypoints (Intersection <code>&amp;</code>):</strong> <code><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_36" data-placeholder="Click to type..."></span></code></li>
+<li><strong>Unique to Flight A (Difference <code>-</code>):</strong> <code><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_37" data-placeholder="Click to type..."></span></code></li>
+<li><strong>Total Consolidated Waypoints (Union <code>|</code> Count):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_38" data-placeholder="Click to type..."></span> waypoints</li>
+<li><strong>Subset Check <code>{&quot;BETNO&quot;, &quot;DOSEN&quot;}</code> in Flight A:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_39" data-placeholder="Click to type..."></span></li>
+<li><strong>Subset Check <code>{&quot;BETNO&quot;, &quot;DOSEN&quot;}</code> in Flight B:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_40" data-placeholder="Click to type..."></span></li>
 </ul>
 
   </main>

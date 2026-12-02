@@ -568,6 +568,21 @@
       box-shadow: 0 0 0 2px rgba(var(--accent-rgb), 0.25);
     }
 
+    .fill-blank-multiline {
+      display: block;
+      width: 100%;
+      margin: 0.5rem 0 0.25rem;
+      padding: 0.65rem 0.85rem;
+      border: 1.5px dashed var(--accent);
+      border-radius: 6px;
+      line-height: 1.65;
+      white-space: pre-wrap;
+    }
+
+    .fill-blank-multiline:focus {
+      border-style: solid;
+    }
+
     .print-page-break {
       height: 0;
       margin: 0;
@@ -762,6 +777,12 @@
         display: none !important;
       }
 
+      .fill-blank-multiline {
+        border: 1.5px solid #222222 !important;
+        border-radius: 4px !important;
+        padding: 0.5rem 0.75rem !important;
+      }
+
       .print-page-break {
         page-break-after: always !important;
         break-after: page !important;
@@ -895,11 +916,7 @@ y = <span class="token-num">40</span> + <span class="token-num">2</span>
 </code></pre>
 </div><p>Explain in your own words why <code>x == y</code> evaluates successfully to <code>True</code>, but attempting <code>x = y</code> inside <code>print()</code> raises a <code>SyntaxError</code>.</p>
 <p><strong>Student Answer / Explanation:</strong></p>
-<p><span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_12" data-placeholder="Click to type..."></span>
-<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_13" data-placeholder="Click to type..."></span>
-<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_14" data-placeholder="Click to type..."></span>
-<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_15" data-placeholder="Click to type..."></span>
-<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_16" data-placeholder="Click to type..."></span></p>
+<p><span class="fill-blank fill-blank-multiline" contenteditable="true" spellcheck="false" data-blank-id="blank_12" data-lines="5" style="min-height: 9.5rem;" data-placeholder="Click to type your answer..."></span></p>
 <hr />
 <div class="part-header-wrapper"><h2 id="part-2-data-types-operators-and-precedence" class="lab-part-heading"><span>Part 2: Data Types, Operators, and Precedence</span> <span class="pts-badge">20 Pts</span></h2></div><h3 id="task-2-1-flight-duration-decomposer" class="lab-task-heading"><span>Task 2.1: Flight Duration Decomposer</span> <span class="pts-badge">8 Pts</span></h3><p>A regional flight has an elapsed flight duration given as an integer number of minutes:</p>
 <div class="code-card">
@@ -918,8 +935,8 @@ y = <span class="token-num">40</span> + <span class="token-num">2</span>
 </div><p>Using <strong>only</strong> integer division (<code>//</code>) and modulo (<code>%</code>), write code to compute the number of whole hours and remaining minutes.</p>
 <p><strong>Student Answer / Output:</strong></p>
 <ul>
-<li><strong>Whole Hours (<code>//</code>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_17" data-placeholder="Click to type..."></span> hours</li>
-<li><strong>Remaining Minutes (<code>%</code>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_18" data-placeholder="Click to type..."></span> minutes</li>
+<li><strong>Whole Hours (<code>//</code>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_13" data-placeholder="Click to type..."></span> hours</li>
+<li><strong>Remaining Minutes (<code>%</code>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_14" data-placeholder="Click to type..."></span> minutes</li>
 </ul>
 <h3 id="task-2-2-scientific-formula-translation-amp-precedence" class="lab-task-heading"><span>Task 2.2: Scientific Formula Translation &amp; Precedence</span> <span class="pts-badge">12 Pts</span></h3><p>Translate the following physics and mathematical expressions into valid Python expressions. Use parentheses explicitly to make operator precedence clear:</p>
 <ol>
@@ -927,11 +944,11 @@ y = <span class="token-num">40</span> + <span class="token-num">2</span>
 </ol>
 <div class="math-block" role="region" aria-label="Mathematical Formula">E = <span class="frac"><span class="num">1</span><span class="den">2</span></span> m v<sup>2</sup></div>
 <p>Where mass <span class="math-inline">m = 1200.0<span class="math-text"> kg</span></span>, velocity <span class="math-inline">v = 45.0<span class="math-text"> m/s</span></span>. Compute and print <span class="math-inline">E</span>.</p>
-<p><strong>Calculated Result (<span class="math-inline">E</span>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_19" data-placeholder="Click to type..."></span> Joules <strong>Program Output:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_20" data-placeholder="Click to type..."></span>
+<p><strong>Calculated Result (<span class="math-inline">E</span>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_15" data-placeholder="Click to type..."></span> Joules <strong>Program Output:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_16" data-placeholder="Click to type..."></span>
 2. <strong>(4 Points) Gravitational Force:</strong></p>
 <div class="math-block" role="region" aria-label="Mathematical Formula">F = G <span class="frac"><span class="num">m<sub>1</sub> m<sub>2</sub></span><span class="den">r<sup>2</sup></span></span></div>
 <p>Where <span class="math-inline">G = 6.674 &times; 10<sup>-11</sup></span>, <span class="math-inline">m<sub>1</sub> = 5.97 &times; 10<sup>24</sup></span>, <span class="math-inline">m<sub>2</sub> = 70.0</span>, <span class="math-inline">r = 6.371 &times; 10<sup>6</sup></span>. Compute and print <span class="math-inline">F</span>.</p>
-<p><strong>Calculated Result (<span class="math-inline">F</span>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_21" data-placeholder="Click to type..."></span> N <strong>Program Output:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_22" data-placeholder="Click to type..."></span>
+<p><strong>Calculated Result (<span class="math-inline">F</span>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_17" data-placeholder="Click to type..."></span> N <strong>Program Output:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_18" data-placeholder="Click to type..."></span>
 3. <strong>(4 Points) Precedence Evaluation:</strong>
 Evaluate the following expression, print its numeric result, and print its data type using <code>type()</code>:</p>
 <div class="code-card">
@@ -947,11 +964,10 @@ Evaluate the following expression, print its numeric result, and print its data 
   </div>
   <pre><code class="language-python">result = <span class="token-num">10</span> + <span class="token-num">3</span> * <span class="token-num">2</span> ** <span class="token-num">3</span> / <span class="token-num">4</span> // <span class="token-num">2</span> - <span class="token-num">1</span>
 </code></pre>
-</div><p><strong>Program Result Value:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_23" data-placeholder="Click to type..."></span>
-<strong>Data Type (<code>type(result)</code>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_24" data-placeholder="Click to type..."></span>
+</div><p><strong>Program Result Value:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_19" data-placeholder="Click to type..."></span>
+<strong>Data Type (<code>type(result)</code>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_20" data-placeholder="Click to type..."></span>
 <strong>Step-by-Step Precedence Breakdown:</strong>
-<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_25" data-placeholder="Click to type..."></span>
-<span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_26" data-placeholder="Click to type..."></span></p>
+<span class="fill-blank fill-blank-multiline" contenteditable="true" spellcheck="false" data-blank-id="blank_21" data-lines="2" style="min-height: 4.2rem;" data-placeholder="Click to type your answer..."></span></p>
 <hr />
 <div class="part-header-wrapper"><h2 id="part-3-interactive-i-o-strings-amp-type-casting" class="lab-part-heading"><span>Part 3: Interactive I/O, Strings &amp; Type Casting</span> <span class="pts-badge">20 Pts</span></h2></div><h3 id="task-3-1-aircraft-fuel-efficiency-calculator" class="lab-task-heading"><span>Task 3.1: Aircraft Fuel Efficiency Calculator</span> <span class="pts-badge">20 Pts</span></h3><p>Write a standalone interactive script that prompts the user for flight statistics and computes fuel efficiency indices:</p>
 <ol>
@@ -987,10 +1003,10 @@ Consumption Rate: 0.119 gal/NM
 </code></pre>
 </div><p><strong>Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Aircraft Model Tested:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_27" data-placeholder="Click to type..."></span></li>
-<li><strong>Distance Flown:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_28" data-placeholder="Click to type..."></span> NM   |   <strong>Fuel Consumed:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_29" data-placeholder="Click to type..."></span> gallons</li>
-<li><strong>Program Fuel Efficiency:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_30" data-placeholder="Click to type..."></span> NM/gal</li>
-<li><strong>Program Consumption Rate:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_31" data-placeholder="Click to type..."></span> gal/NM</li>
+<li><strong>Aircraft Model Tested:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_22" data-placeholder="Click to type..."></span></li>
+<li><strong>Distance Flown:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_23" data-placeholder="Click to type..."></span> NM   |   <strong>Fuel Consumed:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_24" data-placeholder="Click to type..."></span> gallons</li>
+<li><strong>Program Fuel Efficiency:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_25" data-placeholder="Click to type..."></span> NM/gal</li>
+<li><strong>Program Consumption Rate:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_26" data-placeholder="Click to type..."></span> gal/NM</li>
 </ul>
 <hr />
 <div class="part-header-wrapper"><h2 id="part-4-practical-modeling-moore-s-law-calculator" class="lab-part-heading"><span>Part 4: Practical Modeling: Moore’s Law Calculator</span> <span class="pts-badge">25 Pts</span></h2></div><p>In Lecture 1, you explored <strong>Moore’s Law</strong>, which models the historical observation that the number of transistors on microchips roughly doubles every 2 years:</p>
@@ -1028,9 +1044,9 @@ Growth factor since 1971: 67108.86x
 </code></pre>
 </div><p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Target Year (<span class="math-inline">t</span>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_32" data-placeholder="Click to type..."></span></li>
-<li><strong>Estimated Transistors (<span class="math-inline">N(t)</span>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_33" data-placeholder="Click to type..."></span></li>
-<li><strong>Growth Factor Since 1971:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_34" data-placeholder="Click to type..."></span></li>
+<li><strong>Target Year (<span class="math-inline">t</span>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_27" data-placeholder="Click to type..."></span></li>
+<li><strong>Estimated Transistors (<span class="math-inline">N(t)</span>):</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_28" data-placeholder="Click to type..."></span></li>
+<li><strong>Growth Factor Since 1971:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_29" data-placeholder="Click to type..."></span></li>
 </ul>
 <hr />
 <div class="part-header-wrapper"><h2 id="part-5-challenge-task-flight-telemetry-descent-speed-check" class="lab-part-heading"><span>Part 5: Challenge Task — Flight Telemetry Descent Speed Check</span> <span class="pts-badge">20 Pts</span></h2></div><p>An airport approach radar records 3 ground speed readings (in knots) from an approaching aircraft during final glide. Write a Python script to verify whether the aircraft is maintaining a safe approach speed:</p>
@@ -1073,11 +1089,11 @@ Status: [NORMAL] Approach speed within acceptable landing envelope.
 </code></pre>
 </div><p><strong>Student Answer / Program Output:</strong></p>
 <ul>
-<li><strong>Speed Readings Entered:</strong> Reading 1: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_35" data-placeholder="Click to type..."></span> kt  |  Reading 2: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_36" data-placeholder="Click to type..."></span> kt  |  Reading 3: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_37" data-placeholder="Click to type..."></span> kt</li>
-<li><strong>Minimum Speed:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_38" data-placeholder="Click to type..."></span> knots</li>
-<li><strong>Maximum Speed:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_39" data-placeholder="Click to type..."></span> knots</li>
-<li><strong>Average Speed:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_40" data-placeholder="Click to type..."></span> knots</li>
-<li><strong>Status / Warning Message:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_41" data-placeholder="Click to type..."></span></li>
+<li><strong>Speed Readings Entered:</strong> Reading 1: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_30" data-placeholder="Click to type..."></span> kt  |  Reading 2: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_31" data-placeholder="Click to type..."></span> kt  |  Reading 3: <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_32" data-placeholder="Click to type..."></span> kt</li>
+<li><strong>Minimum Speed:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_33" data-placeholder="Click to type..."></span> knots</li>
+<li><strong>Maximum Speed:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_34" data-placeholder="Click to type..."></span> knots</li>
+<li><strong>Average Speed:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_35" data-placeholder="Click to type..."></span> knots</li>
+<li><strong>Status / Warning Message:</strong> <span class="fill-blank" contenteditable="true" spellcheck="false" data-blank-id="blank_36" data-placeholder="Click to type..."></span></li>
 </ul>
 
   </main>
