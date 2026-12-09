@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Python Programming — CATC Course Portal</title>
-  <meta name="description" content="Civil Aviation Training Center (CATC) Python Programming presentation curriculum mind map launcher. 5 widescreen decks, 10 lectures, 179 interactive slides, 5 interactive HTML laboratory sheets, and online JupyterLab workspace.">
+  <meta name="description" content="Civil Aviation Training Center (CATC) Python Programming presentation curriculum mind map launcher. 5 widescreen decks, 10 lectures, 179 interactive slides, 5 interactive HTML laboratory sheets, online JupyterLab workspace, and a Windows CMD guide to install Python 3.14, pip, and JupyterLab.">
 
   <style>
     :root {
@@ -869,6 +869,438 @@
         justify-content: center;
       }
     }
+
+    /* Install Jupyter via CMD (Windows) */
+    .nav-install-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.35rem 0.8rem;
+      border-radius: var(--radius-sm);
+      background: rgba(var(--cyan-rgb), 0.1);
+      border: 1px solid rgba(var(--cyan-rgb), 0.35);
+      color: var(--cyan);
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+      white-space: nowrap;
+    }
+
+    .nav-install-btn:hover {
+      background: var(--cyan);
+      border-color: var(--cyan);
+      color: #ffffff;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 14px rgba(var(--cyan-rgb), 0.4);
+    }
+
+    .nav-install-btn:active {
+      transform: translateY(0);
+    }
+
+    .hint-install-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: rgba(var(--cyan-rgb), 0.1);
+      border: 1px solid rgba(var(--cyan-rgb), 0.35);
+      padding: 0.16rem 0.55rem;
+      border-radius: 4px;
+      color: var(--cyan);
+      font-weight: 600;
+      font-size: 0.76rem;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+
+    .hint-install-link:hover {
+      background: var(--cyan);
+      border-color: var(--cyan);
+      color: #ffffff;
+    }
+
+    .install-section {
+      width: 100%;
+      max-width: 1080px;
+      margin-top: 4rem;
+      scroll-margin-top: 96px;
+      text-align: left;
+    }
+
+    .install-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .install-badge {
+      display: inline-flex;
+      align-items: center;
+      font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Menlo, monospace;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #ff9e58;
+      background: rgba(var(--jupyter-rgb), 0.12);
+      border: 1px solid rgba(var(--jupyter-rgb), 0.4);
+      border-radius: 999px;
+      padding: 0.3rem 0.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .install-title {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--text-bright);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.6rem;
+      text-wrap: balance;
+    }
+
+    .install-title-accent {
+      color: var(--jupyter);
+    }
+
+    .install-desc {
+      font-size: 1rem;
+      color: var(--text-dim);
+      line-height: 1.6;
+      text-wrap: balance;
+    }
+
+    .install-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      justify-content: center;
+      margin-top: 1.1rem;
+    }
+
+    .install-meta-chip {
+      font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Menlo, monospace;
+      font-size: 0.72rem;
+      color: var(--text-dim);
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.25rem 0.7rem;
+    }
+
+    .install-copy-all-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 1.25rem;
+      padding: 0.55rem 1rem;
+      border-radius: var(--radius-sm);
+      background: rgba(var(--jupyter-rgb), 0.12);
+      border: 1px solid rgba(var(--jupyter-rgb), 0.4);
+      color: #ff9e58;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+    }
+
+    .install-copy-all-btn:hover {
+      background: var(--jupyter);
+      border-color: var(--jupyter);
+      color: #ffffff;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 14px rgba(var(--jupyter-rgb), 0.4);
+    }
+
+    .install-copy-all-btn:active {
+      transform: translateY(0);
+    }
+
+    .install-copy-all-btn.copied {
+      background: rgba(var(--mint-rgb), 0.15);
+      border-color: rgba(var(--mint-rgb), 0.55);
+      color: var(--mint);
+      box-shadow: none;
+    }
+
+    .install-steps {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+      margin-top: 2.25rem;
+    }
+
+    .install-step {
+      display: flex;
+      gap: 1.1rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.4rem 1.5rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .step-number {
+      flex: 0 0 auto;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(var(--jupyter-rgb), 0.14);
+      border: 1px solid rgba(var(--jupyter-rgb), 0.45);
+      color: #ff9e58;
+      font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Menlo, monospace;
+      font-size: 0.95rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .step-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .step-title {
+      color: var(--text-bright);
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 0.35rem;
+    }
+
+    .step-desc {
+      color: var(--text-dim);
+      font-size: 0.9rem;
+      line-height: 1.6;
+      margin-bottom: 0.95rem;
+    }
+
+    .inline-cmd {
+      font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Menlo, monospace;
+      font-size: 0.85em;
+      background: rgba(var(--cyan-rgb), 0.1);
+      border: 1px solid rgba(var(--cyan-rgb), 0.25);
+      color: var(--cyan);
+      padding: 0.08rem 0.42rem;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    .cmd-block {
+      background: #090b10;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .cmd-block-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.5rem 0.8rem;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .cmd-block-title {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Menlo, monospace;
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      min-width: 0;
+    }
+
+    .cmd-dots {
+      display: inline-flex;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .cmd-dots i {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      display: block;
+    }
+
+    .cmd-dots i:nth-child(1) { background: var(--coral); }
+    .cmd-dots i:nth-child(2) { background: var(--gold); }
+    .cmd-dots i:nth-child(3) { background: var(--mint); }
+
+    .copy-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      flex-shrink: 0;
+      font-family: inherit;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.28rem 0.6rem;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .copy-btn:hover {
+      border-color: rgba(var(--jupyter-rgb), 0.55);
+      color: #ff9e58;
+      background: rgba(var(--jupyter-rgb), 0.1);
+    }
+
+    .copy-btn.copied {
+      border-color: rgba(var(--mint-rgb), 0.55);
+      color: var(--mint);
+      background: rgba(var(--mint-rgb), 0.1);
+    }
+
+    .cmd-code {
+      padding: 1rem 1.1rem;
+      overflow-x: auto;
+    }
+
+    .cmd-code code {
+      font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Menlo, monospace;
+      font-size: 0.92rem;
+      line-height: 1.5;
+      color: #e2e8f0;
+      white-space: pre;
+    }
+
+    .cmd-prompt {
+      color: var(--jupyter);
+      user-select: none;
+    }
+
+    .step-note {
+      margin-top: 0.8rem;
+      font-size: 0.83rem;
+      color: var(--text-dim);
+      line-height: 1.55;
+    }
+
+    .step-note strong {
+      color: #ff9e58;
+      font-weight: 700;
+    }
+
+    .step-verify {
+      margin-top: 0.8rem;
+      font-size: 0.83rem;
+      color: var(--text-dim);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .step-verify-label {
+      font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Menlo, monospace;
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--mint);
+      border: 1px solid rgba(var(--mint-rgb), 0.4);
+      background: rgba(var(--mint-rgb), 0.1);
+      border-radius: 4px;
+      padding: 0.12rem 0.45rem;
+    }
+
+    .install-tips {
+      margin-top: 1.5rem;
+    }
+
+    .install-tips-title {
+      color: var(--text-bright);
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .install-tips-desc {
+      color: var(--text-dim);
+      font-size: 0.88rem;
+      margin-bottom: 1rem;
+    }
+
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+
+    .tip-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.05rem 1.15rem;
+    }
+
+    .tip-card h3 {
+      color: var(--text-bright);
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    .tip-card p {
+      color: var(--text-dim);
+      font-size: 0.83rem;
+      line-height: 1.6;
+    }
+
+    .install-outro {
+      margin-top: 1.5rem;
+      text-align: center;
+      color: var(--text-dim);
+      font-size: 0.88rem;
+    }
+
+    .install-outro a {
+      color: #ff9e58;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .install-outro a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 720px) {
+      .install-step {
+        flex-direction: column;
+        gap: 0.85rem;
+        padding: 1.2rem 1.15rem;
+      }
+      .tips-grid {
+        grid-template-columns: 1fr;
+      }
+      .cmd-code code {
+        font-size: 0.84rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .nav-install-btn {
+        justify-content: center;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -895,6 +1327,10 @@
           <span class="nav-badge">5 Lab Sheets</span>
           <span class="nav-badge">179 Slides</span>
         </div>
+        <a href="#install-jupyter" class="nav-install-btn" title="Install Python and JupyterLab via Windows Command Prompt">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+          <span>Install Jupyter via CMD</span>
+        </a>
         <a href="https://jupyter.org/try-jupyter/lab/" target="_blank" rel="noopener noreferrer" class="nav-jupyter-btn" title="Open online JupyterLab sandbox in your browser">
           <svg class="jupyter-icon" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.157 22.201A1.784 1.799 0 0 1 5.374 24a1.784 1.799 0 0 1-1.784-1.799 1.784 1.799 0 0 1 1.784-1.799 1.784 1.799 0 0 1 1.783 1.799zM20.582 1.427a1.415 1.427 0 0 1-1.415 1.428 1.415 1.427 0 0 1-1.416-1.428A1.415 1.427 0 0 1 19.167 0a1.415 1.427 0 0 1 1.415 1.427zM4.992 3.336A1.047 1.056 0 0 1 3.946 4.39a1.047 1.056 0 0 1-1.047-1.055A1.047 1.056 0 0 1 3.946 2.28a1.047 1.056 0 0 1 1.046 1.056zm7.336 1.517c3.769 0 7.06 1.38 8.768 3.424a9.363 9.363 0 0 0-3.393-4.547 9.238 9.238 0 0 0-5.377-1.728A9.238 9.238 0 0 0 6.95 3.73a9.363 9.363 0 0 0-3.394 4.547c1.713-2.04 5.004-3.424 8.772-3.424zm.001 13.295c-3.768 0-7.06-1.381-8.768-3.425a9.363 9.363 0 0 0 3.394 4.547A9.238 9.238 0 0 0 12.33 21a9.238 9.238 0 0 0 5.377-1.729 9.363 9.363 0 0 0 3.393-4.547c-1.712 2.044-5.003 3.425-8.772 3.425Z"/></svg>
           <span>Try JupyterLab</span>
@@ -1082,9 +1518,134 @@
         </a>
         <span>&bull; Click</span>
         <span class="hint-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg> Lab Sheet</span>
-        <span>to view interactive HTML exercises</span>
+        <span>to view interactive HTML exercises &bull;</span>
+        <a href="#install-jupyter" class="hint-install-link" title="Install Python and JupyterLab via Windows Command Prompt"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg><span>Install Jupyter via CMD</span></a>
       </div>
     </div>
+
+
+    <!-- Install Jupyter Notebook via CMD (Windows) -->
+    <section class="install-section" id="install-jupyter" aria-labelledby="install-jupyter-title">
+      <div class="install-header">
+        <div class="install-badge">Pre-Flight Setup &bull; Windows CMD</div>
+        <h2 class="install-title" id="install-jupyter-title">Install <span class="install-title-accent">Jupyter Notebook</span> via Command Prompt</h2>
+        <p class="install-desc">Install Python 3.14, pip, and JupyterLab on Windows in four CMD commands &mdash; then launch JupyterLab locally for the lab exercises.</p>
+        <div class="install-meta" aria-label="Installation requirements">
+          <span class="install-meta-chip">Windows 10 / 11</span>
+          <span class="install-meta-chip">Command Prompt (CMD)</span>
+          <span class="install-meta-chip">Internet required</span>
+          <span class="install-meta-chip">~5 minutes</span>
+        </div>
+        <button type="button" class="install-copy-all-btn" id="copy-all-cmds" data-label="Copy all 4 install commands" title="Copy the four installation commands to the clipboard">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+          <span>Copy all 4 install commands</span>
+        </button>
+      </div>
+
+      <ol class="install-steps">
+        <li class="install-step">
+          <div class="step-number" aria-hidden="true">1</div>
+          <div class="step-body">
+            <h3 class="step-title">Download & install Python 3.14</h3>
+            <p class="step-desc">Open <strong>Command Prompt</strong> (press <code class="inline-cmd">Win + R</code>, type <code class="inline-cmd">cmd</code>, press Enter) and run the winget command below. Wait for the installation to finish, then <strong>close and reopen CMD</strong> so Windows refreshes the PATH.</p>
+            <div class="cmd-block">
+              <div class="cmd-block-header">
+                <span class="cmd-block-title"><span class="cmd-dots" aria-hidden="true"><i></i><i></i><i></i></span> Command Prompt</span>
+                <button type="button" class="copy-btn" data-copy="winget install -e --id Python.Python.3.14" data-label="Copy" aria-label="Copy command: winget install -e --id Python.Python.3.14"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span>Copy</span></button>
+              </div>
+              <pre class="cmd-code"><code data-copy="winget install -e --id Python.Python.3.14" data-copy-all="true"><span class="cmd-prompt" aria-hidden="true">C:\></span> winget install -e --id Python.Python.3.14</code></pre>
+            </div>
+            <p class="step-verify"><span class="step-verify-label">Verify</span> In the reopened CMD, run <code class="inline-cmd">py --version</code> &mdash; it should print <code class="inline-cmd">Python 3.14.x</code>.</p>
+          </div>
+        </li>
+
+        <li class="install-step">
+          <div class="step-number" aria-hidden="true">2</div>
+          <div class="step-body">
+            <h3 class="step-title">Download the pip installer</h3>
+            <p class="step-desc"><code class="inline-cmd">curl</code> is built into Windows 10 / 11. Download the official pip bootstrap script <code class="inline-cmd">get-pip.py</code> into the current folder.</p>
+            <div class="cmd-block">
+              <div class="cmd-block-header">
+                <span class="cmd-block-title"><span class="cmd-dots" aria-hidden="true"><i></i><i></i><i></i></span> Command Prompt</span>
+                <button type="button" class="copy-btn" data-copy="curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py" data-label="Copy" aria-label="Copy command: curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span>Copy</span></button>
+              </div>
+              <pre class="cmd-code"><code data-copy="curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py" data-copy-all="true"><span class="cmd-prompt" aria-hidden="true">C:\></span> curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py</code></pre>
+            </div>
+            <p class="step-note"><strong>Tip:</strong> Run this from any empty folder (for example, your Downloads folder) so <code class="inline-cmd">get-pip.py</code> is easy to find in the next step.</p>
+          </div>
+        </li>
+
+        <li class="install-step">
+          <div class="step-number" aria-hidden="true">3</div>
+          <div class="step-body">
+            <h3 class="step-title">Install pip</h3>
+            <p class="step-desc">Run the downloaded script with the Python launcher to install pip.</p>
+            <div class="cmd-block">
+              <div class="cmd-block-header">
+                <span class="cmd-block-title"><span class="cmd-dots" aria-hidden="true"><i></i><i></i><i></i></span> Command Prompt</span>
+                <button type="button" class="copy-btn" data-copy="py get-pip.py" data-label="Copy" aria-label="Copy command: py get-pip.py"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span>Copy</span></button>
+              </div>
+              <pre class="cmd-code"><code data-copy="py get-pip.py" data-copy-all="true"><span class="cmd-prompt" aria-hidden="true">C:\></span> py get-pip.py</code></pre>
+            </div>
+            <p class="step-verify"><span class="step-verify-label">Verify</span> Run <code class="inline-cmd">py -m pip --version</code> &mdash; it should print the pip version.</p>
+          </div>
+        </li>
+
+        <li class="install-step">
+          <div class="step-number" aria-hidden="true">4</div>
+          <div class="step-body">
+            <h3 class="step-title">Install JupyterLab</h3>
+            <p class="step-desc">Install JupyterLab (which includes the Jupyter Notebook server) with pip. This may take a few minutes.</p>
+            <div class="cmd-block">
+              <div class="cmd-block-header">
+                <span class="cmd-block-title"><span class="cmd-dots" aria-hidden="true"><i></i><i></i><i></i></span> Command Prompt</span>
+                <button type="button" class="copy-btn" data-copy="pip install jupyterlab" data-label="Copy" aria-label="Copy command: pip install jupyterlab"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span>Copy</span></button>
+              </div>
+              <pre class="cmd-code"><code data-copy="pip install jupyterlab" data-copy-all="true"><span class="cmd-prompt" aria-hidden="true">C:\></span> pip install jupyterlab</code></pre>
+            </div>
+            <p class="step-note"><strong>Tip:</strong> If <code class="inline-cmd">pip</code> is not recognized, close and reopen CMD, or use <code class="inline-cmd">py -m pip install jupyterlab</code> instead.</p>
+          </div>
+        </li>
+
+        <li class="install-step">
+          <div class="step-number" aria-hidden="true">5</div>
+          <div class="step-body">
+            <h3 class="step-title">Launch JupyterLab</h3>
+            <p class="step-desc">Start JupyterLab in CMD. Your browser opens automatically at <code class="inline-cmd">http://localhost:8888</code> &mdash; create a notebook from the Launcher to start the lab exercises. Press <code class="inline-cmd">Ctrl + C</code> in CMD to stop the server. For the classic notebook interface, run <code class="inline-cmd">jupyter notebook</code> instead.</p>
+            <div class="cmd-block">
+              <div class="cmd-block-header">
+                <span class="cmd-block-title"><span class="cmd-dots" aria-hidden="true"><i></i><i></i><i></i></span> Command Prompt</span>
+                <button type="button" class="copy-btn" data-copy="jupyter lab" data-label="Copy" aria-label="Copy command: jupyter lab"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span>Copy</span></button>
+              </div>
+              <pre class="cmd-code"><code data-copy="jupyter lab"><span class="cmd-prompt" aria-hidden="true">C:\></span> jupyter lab</code></pre>
+            </div>
+            <p class="step-note"><strong>Tip:</strong> Keep the CMD window open while using JupyterLab &mdash; closing it stops the server.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="install-tips">
+        <h3 class="install-tips-title">Troubleshooting</h3>
+        <p class="install-tips-desc">If a command is not recognized, try these fixes before re-running the steps above.</p>
+        <div class="tips-grid">
+          <div class="tip-card">
+            <h3>&lsquo;winget&rsquo; is not recognized</h3>
+            <p>Update or reinstall <strong>App Installer</strong> from the Microsoft Store, then reopen CMD and run Step 1 again.</p>
+          </div>
+          <div class="tip-card">
+            <h3>&lsquo;pip&rsquo; is not recognized</h3>
+            <p>Close and reopen CMD after Step 1, or use the Python launcher instead: <code class="inline-cmd">py -m pip install jupyterlab</code>.</p>
+          </div>
+          <div class="tip-card">
+            <h3>&lsquo;jupyter&rsquo; is not recognized</h3>
+            <p>Reopen CMD so the updated PATH is loaded, then run <code class="inline-cmd">jupyter lab</code> again.</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="install-outro">Prefer not to install anything? <a href="https://jupyter.org/try-jupyter/lab/" target="_blank" rel="noopener noreferrer">Try JupyterLab online</a> in your browser instead.</p>
+    </section>
+
   </main>
 
   <!-- Footer -->
@@ -1249,6 +1810,65 @@
         });
       });
     });
+  </script>
+  <script>
+
+    // Install section: copy CMD commands to clipboard
+    document.addEventListener('DOMContentLoaded', () => {
+      function showCopied(btn) {
+        if (!btn.dataset.label) btn.dataset.label = btn.textContent.trim();
+        const label = btn.querySelector('span');
+        btn.classList.add('copied');
+        if (label) {
+          label.textContent = 'Copied!';
+        } else {
+          btn.textContent = 'Copied!';
+        }
+        setTimeout(() => {
+          btn.classList.remove('copied');
+          if (label) {
+            label.textContent = btn.dataset.label;
+          } else {
+            btn.textContent = btn.dataset.label;
+          }
+        }, 1800);
+      }
+
+      function copyText(text, btn) {
+        function fallback() {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); } catch (e) { /* clipboard unavailable */ }
+          document.body.removeChild(ta);
+          showCopied(btn);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => showCopied(btn)).catch(fallback);
+        } else {
+          fallback();
+        }
+      }
+
+      document.querySelectorAll('.copy-btn[data-copy]').forEach((btn) => {
+        btn.addEventListener('click', () => copyText(btn.dataset.copy, btn));
+      });
+
+      const copyAllBtn = document.getElementById('copy-all-cmds');
+      if (copyAllBtn) {
+        copyAllBtn.addEventListener('click', () => {
+          const commands = Array.from(document.querySelectorAll('[data-copy-all]'))
+            .map((el) => el.dataset.copy)
+            .filter(Boolean);
+          copyText(commands.join('\n'), copyAllBtn);
+        });
+      }
+    });
+
   </script>
 </body>
 </html>
